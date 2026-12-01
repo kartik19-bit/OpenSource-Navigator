@@ -1,0 +1,17 @@
+method,metric,score
+dense,precision@5,0.1387
+dense,recall@5,0.4667
+dense,mrr@5,0.5922
+dense,ndcg@5,0.5319
+keyword,precision@5,0.0773
+keyword,recall@5,0.2533
+keyword,mrr@5,0.2691
+keyword,ndcg@5,0.2543
+hybrid_rrf,precision@5,0.132
+hybrid_rrf,recall@5,0.4433
+hybrid_rrf,mrr@5,0.5777
+hybrid_rrf,ndcg@5,0.5133
+hybrid_reranked,precision@5,0.128
+hybrid_reranked,recall@5,0.4267
+hybrid_reranked,mrr@5,0.6044
+hybrid_reranked,ndcg@5,0.5274

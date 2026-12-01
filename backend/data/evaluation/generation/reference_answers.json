@@ -1,0 +1,701 @@
+[
+  {
+    "query_id": "q001",
+    "reference_answer_draft": "Spring Framework 5.0 RC3 introduces key updates including disabling DTD and external entity resolution in XmlEventDecoder to safeguard against XXE and XML bomb attacks (SPR-15797). It also resolves a silent fallback to localhost:80 in ReactorHttpClientConnector, integrates AsynchronousFileChannel with DataBufferUtils for WebFlux resource handling, adds WebTestClientConfigurer convenience methods, and introduces the Kotlin functional bean registration DSL.",
+    "expected_document_ids": [
+      "90e83ae0-967f-4d39-8d90-00e6779445d7",
+      "1c9a64ee-c887-4086-a004-ee9eeba1b2ca"
+    ],
+    "expected_key_points_draft": [
+      "5.0 RC3 Release",
+      "XmlEventDecoder XXE protection",
+      "ReactorHttpClientConnector",
+      "WebTestClientConfigurer",
+      "Kotlin functional bean registration DSL"
+    ],
+    "source_title": "5.0 RC3 Release",
+    "source_url": "https://github.com/spring-projects/spring-framework/releases/tag/v5.0.0.RC3",
+    "verification_status": "verified"
+  },
+  {
+    "query_id": "q002",
+    "reference_answer_draft": "Docker Compose currently ignores the `--parallel` flag and `COMPOSE_PARALLEL_LIMIT` environment variable since migrating builds to Bake. This causes low-resource CI machines with limited vCPU and RAM to run out of memory (OOM) when compiling multiple services simultaneously. The requested solution is to pass build concurrency throttling directly through to buildx Bake's native per-target limits (available in buildx v0.38.0+).",
+    "expected_document_ids": [
+      "88c2cefb-fc2d-4fac-919c-7d50fe46125a"
+    ],
+    "expected_key_points_draft": [
+      "COMPOSE_PARALLEL_LIMIT",
+      "Bake build concurrency limit",
+      "OOM in CI build",
+      "buildx v0.38.0"
+    ],
+    "source_title": "Restore build concurrency limit now that bake supports it",
+    "source_url": "https://github.com/docker/compose/issues/14313",
+    "verification_status": "verified"
+  },
+  {
+    "query_id": "q003",
+    "reference_answer_draft": "Redis 8.2.7 is marked as high-urgency update containing critical fixes: resolving startup crashes on AArch64 (RediSearch), restoring original filter order for the SCAN command, correcting stream XTRIM/XADD entry deletion handling under approx mode, preventing blocked client reset anomalies on shutdown cancellation, addressing heap-buffer-overflow during CLUSTER FORGET, and preventing hostname rejections in cluster-announce-ip.",
+    "expected_document_ids": [
+      "ab699a73-f299-4570-a625-cef60b18e7de",
+      "47957f74-c603-4995-8880-a9a371bd828a"
+    ],
+    "expected_key_points_draft": [
+      "8.2.7",
+      "AArch64 crash",
+      "SCAN filter order",
+      "CLUSTER FORGET heap-buffer-overflow",
+      "cluster-announce-ip"
+    ],
+    "source_title": "8.2.7",
+    "source_url": "https://github.com/redis/redis/releases/tag/8.2.7",
+    "verification_status": "verified"
+  },
+  {
+    "query_id": "q004",
+    "reference_answer_draft": "In Spring Data JPA, when a question mark (?) is placed inside a SQL comment (such as `-- Remove?`) in a native query, the internal query parser incorrectly identifies it as a JDBC positional parameter bind marker rather than ignoring the commented segment. This triggers a query parsing exception due to mixed parameter bindings during repository method initialization.",
+    "expected_document_ids": [
+      "005b7a06-280b-45f0-bc81-2f919c3d005f",
+      "bf8e684b-4582-4286-b409-3ac26c6c2816"
+    ],
+    "expected_key_points_draft": [
+      "question mark in SQL comment",
+      "native query",
+      "positional parameter bind marker",
+      "parameter parsing exception"
+    ],
+    "source_title": "[Bug] Question mark in SQL comment erroneously detected as parameter bind marker",
+    "source_url": "https://github.com/spring-projects/spring-data-jpa/issues/3850",
+    "verification_status": "verified"
+  },
+  {
+    "query_id": "q005",
+    "reference_answer_draft": "Release: v2.7.6 Tag: v2.7.6 Release notes: ## :lady_beetle: Bug Fixes - `ScheduledBeanLazyInitializationExcludeFilter` is auto-configured even when annotation-based scheduled has not been enabled [#33283](https://github.com/spring-projects/spring-boot/issues/33283) - SpringBootContextLoader prints banner twice when using a `@ContextHierarchy` [#33262](https://github.com/spring-projects/spring-boot/issues/33262) - Properties migrator causes an application to fail to start if it tries to map a property whose metadata data entry contains an invalid configuration property name [#33249](https://github.com/spring-projects/spring-boot/issues/33249) - Configuration property binding does not deal with bridge methods [#33211](https://github.com/spring-projects/spring-boot/issues/33211) - Configuring management.server.port via a config tree results in a ConverterNotFoundException when the management context is refreshed [#33168](https://github.com/spring-projects/spring-boot/issues/33168) - De",
+    "expected_document_ids": [
+      "20a9f260-ae17-4622-b830-801abd169bfd",
+      "1c9a64ee-c887-4086-a004-ee9eeba1b2ca"
+    ],
+    "expected_key_points_draft": [
+      "v2.7.6"
+    ],
+    "source_title": "v2.7.6",
+    "source_url": "https://github.com/spring-projects/spring-boot/releases/tag/v2.7.6",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q006",
+    "reference_answer_draft": "Pull Request: Update RedisTimeSeries to version 8.11.90 Description: ## Summary Updates the bundled RedisTimeSeries pin in `modules/modules.yaml` from **v8.10.0 to v8.11.90**, the **8.12 release candidate**. | Module | From | To | |---|---|---| | RedisTimeSeries | v8.10.0 | v8.11.90 | The upstream tag resolves to `ef84d314675a693998092db24b5adf8cc314d004`, the current `8.12` release-branch head. Its source version is `8.11.90`. RedisJSON and RedisBloom are handled separately by #15964 and #15966. ## Release notes — RedisTimeSeries 8.12 release candidate Based on the published [`v8.11.90` tag](https://github.com/RedisTimeSeries/RedisTimeSeries/tree/v8.11.90) at [`ef84d314`](https://github.com/RedisTimeSeries/RedisTimeSeries/commit/ef84d314675a693998092db24b5adf8cc314d004). These notes describe the actual changes since **8.10.0**, excluding features already backported into that release. ### Bug fixes and robustness - **Correct replication and AOF replay for increments with labels",
+    "expected_document_ids": [
+      "49239b18-e3b0-41fd-b2ec-65017311be04",
+      "47957f74-c603-4995-8880-a9a371bd828a"
+    ],
+    "expected_key_points_draft": [
+      "Update RedisTimeSeries to version 8.11.90"
+    ],
+    "source_title": "Update RedisTimeSeries to version 8.11.90",
+    "source_url": "https://github.com/redis/redis/pull/15969",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q007",
+    "reference_answer_draft": "Release: 2.6.4 Tag: 2.6.4 Release notes: ## :green_book: Links * [Spring Data JPA 2.6 Reference documentation](https://docs.spring.io/spring-data/jpa/docs/2.6.4/reference/html/) * [Spring Data JPA 2.6 Javadoc](https://docs.spring.io/spring-data/jpa/docs/2.6.4/api/) ## :star: New Features - Incorrectly generating count queries for queries starting with whitespaces. [#2393](https://github.com/spring-projects/spring-data-jpa/issues/2393) ## :lady_beetle: Bug Fixes - Count query removes `distinct` phrase if from part of JPA query contains newline character [#2341](https://github.com/spring-projects/spring-data-jpa/issues/2341) - NativeQuery with Pagination [#2260](https://github.com/spring-projects/spring-data-jpa/issues/2260) - SimpleJpaRepository.deleteAllByIdInBatch accepts Iterable but JPA requires Collection [#2242](https://github.com/spring-projects/spring-data-jpa/issues/2242) ## :notebook_with_decorative_cover: Documentation - Grammar mistake in documentation [#2487](https:/",
+    "expected_document_ids": [
+      "87e16936-699f-4952-b3d9-034f767743c2",
+      "bf8e684b-4582-4286-b409-3ac26c6c2816"
+    ],
+    "expected_key_points_draft": [
+      "2.6.4"
+    ],
+    "source_title": "2.6.4",
+    "source_url": "https://github.com/spring-projects/spring-data-jpa/releases/tag/2.6.4",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q008",
+    "reference_answer_draft": "Release: v2.2.1.RELEASE Tag: v2.2.1.RELEASE Release notes: ## :mega: Notes - `@ConfigurationProperties` scanning is now disabled by default and needs to be explicitly opted into by adding the `@ConfigurationPropertiesScan` annotation. More details related to this change can be found [here](https://github.com/spring-projects/spring-boot/issues/18674). ## :star: New Features - Support constructor binding for property nested inside a JavaBean [#18894](https://github.com/spring-projects/spring-boot/issues/18894) - Support amqps:// URIs in spring.rabbitmq.addresses [#18885](https://github.com/spring-projects/spring-boot/issues/18885) - Add config property for CodecConfigurer.maxInMemorySize in WebFlux [#18828](https://github.com/spring-projects/spring-boot/issues/18828) - Make test slices' type exclude filters public [#18746](https://github.com/spring-projects/spring-boot/issues/18746) ## :beetle: Bug Fixes - Recursive property in `@ConfigurationProperties` causes java.l",
+    "expected_document_ids": [
+      "95b19c40-88ff-461b-ac08-69161f402f95",
+      "1c9a64ee-c887-4086-a004-ee9eeba1b2ca"
+    ],
+    "expected_key_points_draft": [
+      "v2.2.1.RELEASE"
+    ],
+    "source_title": "v2.2.1.RELEASE",
+    "source_url": "https://github.com/spring-projects/spring-boot/releases/tag/v2.2.1.RELEASE",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q009",
+    "reference_answer_draft": "Spring Security If [Spring Security](https://spring.io/projects/spring-security) is on the classpath, then web applications are secured by default. This includes securing Spring Boot’s /error endpoint. Spring Boot relies on Spring Security’s content-negotiation strategy to determine whether to use httpBasic or formLogin. To add method-level security to a web application, you can also add [@EnableMethodSecurity](https://docs.spring.io/spring-security/reference/7.1/api/java/org/springframework/security/config/annotation/method/configuration/EnableMethodSecurity.html) with your desired settings. Additional information can be found in the [Spring Security Reference Guide](https://docs.spring.io/spring-security/reference/7.1/servlet/authorization/method-security.html). The default [UserDetailsService](https://docs.spring.io/spring-security/reference/7.1/api/java/org/springframework/security/core/userdetails/UserDetailsService.html) has a single user. The user name is user, and the password",
+    "expected_document_ids": [
+      "76c314b2-a502-48fb-a9ee-1b69adc32c75",
+      "00cede1b-622c-4df4-abde-cb1d412afcea"
+    ],
+    "expected_key_points_draft": [
+      "Spring Security :: Spring Boot"
+    ],
+    "source_title": "Spring Security :: Spring Boot",
+    "source_url": "https://docs.spring.io/spring-boot/reference/web/spring-security.html",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q010",
+    "reference_answer_draft": "Release: 5.3.0.RELEASE Tag: 5.3.0.RELEASE Release notes: ## :star: New Features - Update What's New Section [#8062](https://github.com/spring-projects/spring-security/issues/8062) - Document JdbcOAuth2AuthorizedClientService [#8061](https://github.com/spring-projects/spring-security/issues/8061) - Add oauth2login xml sample [#8060](https://github.com/spring-projects/spring-security/issues/8060) - Update doc diagram palette to use sans-serif font [#8057](https://github.com/spring-projects/spring-security/issues/8057) - Add SecurityFilterChain Figure [#8055](https://github.com/spring-projects/spring-security/issues/8055) - oauth2Client Test Support should allow configuration of principal name [#8054](https://github.com/spring-projects/spring-security/issues/8054) - Add Kotlin Configuration section to docs [#8051](https://github.com/spring-projects/spring-security/pull/8051) - Add anchors to SAML 2.0 documentation [#8049](https://github.com/spring-projects/spring-security/issu",
+    "expected_document_ids": [
+      "1209915c-f03f-4627-9285-290dc241fd12",
+      "00cede1b-622c-4df4-abde-cb1d412afcea"
+    ],
+    "expected_key_points_draft": [
+      "5.3.0.RELEASE"
+    ],
+    "source_title": "5.3.0.RELEASE",
+    "source_url": "https://github.com/spring-projects/spring-security/releases/tag/5.3.0.RELEASE",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q011",
+    "reference_answer_draft": "Pull Request: MINOR: Use diamond operator in StagedMergeIterator tests Description: Use `<>` for `StagedMergeIterator` constructor calls in the tests to remove raw type warnings. Reviewers: Yahya Kisana (github:ykisana), Chia-Ping Tsai <chia7712@gmail.com>",
+    "expected_document_ids": [
+      "0de60984-addc-4bcb-b8a7-8e1303de66f8",
+      "ac662af7-597f-446e-b3dc-f7ef9b7642c3"
+    ],
+    "expected_key_points_draft": [
+      "MINOR: Use diamond operator in StagedMergeIterator tests"
+    ],
+    "source_title": "MINOR: Use diamond operator in StagedMergeIterator tests",
+    "source_url": "https://github.com/apache/kafka/pull/24074",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q012",
+    "reference_answer_draft": "Pull Request: Custom layers in the Gradle plugin include excluded content instead of excluding it Description: `LayeredSpec.IntoLayerSpec.exclude(..)` adds the given patterns to the `includes` list rather than the `excludes` list. As a result, the content that the user asked to exclude becomes the only content that the layer claims, and nothing is excluded: ```groovy layered { application { intoLayer(\"application\") { exclude \"org/example/internal/**\" } } // ... } ``` With the configuration above, the `application` layer ends up containing only `org/example/internal/**` rather than everything else. Since `intoLayer` closures are evaluated from top to bottom and \"any content not claimed by an earlier `intoLayer` closure remains available for subsequent ones\", this silently produces a `layers.idx` that claims the opposite of the requested content. The same problem applies to the `group:artifact` patterns of the `dependencies` section. The reference documentation states that",
+    "expected_document_ids": [
+      "810778fe-aa5c-4732-8c07-aa393bb1ed96",
+      "1c9a64ee-c887-4086-a004-ee9eeba1b2ca"
+    ],
+    "expected_key_points_draft": [
+      "Custom layers in the Gradle plugin include excluded content instead of excluding it"
+    ],
+    "source_title": "Custom layers in the Gradle plugin include excluded content instead of excluding it",
+    "source_url": "https://github.com/spring-projects/spring-boot/pull/52530",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q013",
+    "reference_answer_draft": "Release: v1.4.4.RELEASE Tag: v1.4.4.RELEASE Release notes: No release notes.",
+    "expected_document_ids": [
+      "54386079-b581-4142-acf8-2fd4b6b2e508",
+      "1c9a64ee-c887-4086-a004-ee9eeba1b2ca"
+    ],
+    "expected_key_points_draft": [
+      "v1.4.4.RELEASE"
+    ],
+    "source_title": "v1.4.4.RELEASE",
+    "source_url": "https://github.com/spring-projects/spring-boot/releases/tag/v1.4.4.RELEASE",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q014",
+    "reference_answer_draft": "Release: v5.0.0-rc.2 Tag: v5.0.0-rc.2 Release notes: ## What's Changed * Next release will be major version v5.x by @ndeloof in https://github.com/docker/compose/pull/13375 * images command should display image Created time or N/A if not available by @ndeloof in https://github.com/docker/compose/pull/13376 **Full Changelog**: https://github.com/docker/compose/compare/v5.0.0-rc.1...v5.0.0-rc.2",
+    "expected_document_ids": [
+      "6aea2729-1ce3-4b1f-9b2c-39706e293931"
+    ],
+    "expected_key_points_draft": [
+      "v5.0.0-rc.2"
+    ],
+    "source_title": "v5.0.0-rc.2",
+    "source_url": "https://github.com/docker/compose/releases/tag/v5.0.0-rc.2",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q015",
+    "reference_answer_draft": "Pull Request: Redis 8.4.8 Description: Security fixes ============== * Heap buffer overflow when propagating a `PUBLISH`/`SPUBLISH` message larger than 4GB over the cluster bus in cluster mode <!-- CURSOR_SUMMARY --> > [!NOTE] > **High Risk** > Addresses a security-critical heap buffer overflow in cluster pub/sub and changes command error behavior for oversized messages in cluster mode; upgrade urgency is SECURITY. > > **Overview** > **Redis 8.4.8** security patch release that bumps version metadata and documents a fix for a **heap buffer overflow** when cluster mode propagates `PUBLISH`/`SPUBLISH` payloads larger than the cluster bus can represent (~4GB). > > Cluster publish propagation now uses **`clusterGetPublishMessageLength`** to bound-check channel and message sizes against `UINT32_MAX` before allocating or copying into a cluster message block. Oversized publishes fail early: `clusterCreatePublishMsgBlock` returns `NULL`, propagation is skipped, and **`PUBLISH`/`SPUBLISH`**",
+    "expected_document_ids": [
+      "1251bad5-8289-4ef6-a399-c6bb93913e7e",
+      "47957f74-c603-4995-8880-a9a371bd828a"
+    ],
+    "expected_key_points_draft": [
+      "Redis 8.4.8"
+    ],
+    "source_title": "Redis 8.4.8",
+    "source_url": "https://github.com/redis/redis/pull/16073",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q016",
+    "reference_answer_draft": "Pull Request: Add XML guidance to authorizeRequests warning Description: The deprecation warning logged by `DefaultFilterChainValidator` when a `FilterSecurityInterceptor` is present only mentions `authorizeHttpRequests`, which gives XML users no way to resolve it. The message now also tells XML users to remove `use-authorization-manager=\"false\"` from their `<http>` element or set it to `\"true\"`. `WebSecurityFilterChainValidator` is unchanged since it only validates Java configuration. A test asserting the new message is added to `DefaultFilterChainValidatorTests`. Closes gh-17259 🤖 Generated with [Claude Code](https://claude.com/claude-code) https://claude.ai/code/session_01EvRReaJAub1kDDgcjR6dey",
+    "expected_document_ids": [
+      "5f49126e-dfc5-4048-b0c2-dd58246f7202",
+      "00cede1b-622c-4df4-abde-cb1d412afcea"
+    ],
+    "expected_key_points_draft": [
+      "Add XML guidance to authorizeRequests warning"
+    ],
+    "source_title": "Add XML guidance to authorizeRequests warning",
+    "source_url": "https://github.com/spring-projects/spring-security/pull/20001",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q017",
+    "reference_answer_draft": "Release: v3.3.0-RC1 Tag: v3.3.0-RC1 Release notes: ## :star: New Features - Add configuration key spring.rabbitmq.template.allowed-list-patterns [#40421](https://github.com/spring-projects/spring-boot/pull/40421) - Add spring.graphql.websocket.keep-alive property [#40320](https://github.com/spring-projects/spring-boot/issues/40320) - Add Spring Pulsar transaction support [#40189](https://github.com/spring-projects/spring-boot/pull/40189) - Make it harder to misconfigure logging.threshold.console in yaml [#40124](https://github.com/spring-projects/spring-boot/issues/40124) - Make configuration properties for Pulsar failover more concise [#40077](https://github.com/spring-projects/spring-boot/issues/40077) - Add support for Prometheus Client 1.x and simpleclient [#40023](https://github.com/spring-projects/spring-boot/pull/40023) - Delay interaction with Lazy CqlSession bean until first required usage [#39948](https://github.com/spring-projects/spring-boot/pull/39948) - Add pr",
+    "expected_document_ids": [
+      "24667d41-6dd5-4b8a-9e70-9376a42c5201",
+      "1c9a64ee-c887-4086-a004-ee9eeba1b2ca"
+    ],
+    "expected_key_points_draft": [
+      "v3.3.0-RC1"
+    ],
+    "source_title": "v3.3.0-RC1",
+    "source_url": "https://github.com/spring-projects/spring-boot/releases/tag/v3.3.0-RC1",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q018",
+    "reference_answer_draft": "SQL Databases The [Spring Framework](https://spring.io/projects/spring-framework) provides extensive support for working with SQL databases, from direct JDBC access using [JdbcClient](https://docs.spring.io/spring-framework/docs/7.0.x/javadoc-api/org/springframework/jdbc/core/simple/JdbcClient.html) or [JdbcTemplate](https://docs.spring.io/spring-framework/docs/7.0.x/javadoc-api/org/springframework/jdbc/core/JdbcTemplate.html) to complete “object relational mapping” technologies such as Hibernate. [Spring Data](https://spring.io/projects/spring-data) provides an additional level of functionality: creating [Repository](https://docs.spring.io/spring-data/commons/reference/4.1.2/api/java/org/springframework/data/repository/Repository.html) implementations directly from interfaces and using conventions to generate queries from your method names. Java’s [DataSource](https://docs.oracle.com/en/java/javase/17/docs/api/java.sql/javax/sql/DataSource.html) interface provides a standard method of",
+    "expected_document_ids": [
+      "bf8e684b-4582-4286-b409-3ac26c6c2816"
+    ],
+    "expected_key_points_draft": [
+      "SQL Databases :: Spring Boot"
+    ],
+    "source_title": "SQL Databases :: Spring Boot",
+    "source_url": "https://docs.spring.io/spring-boot/reference/data/sql.html",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q019",
+    "reference_answer_draft": "Pull Request: Expose matched PathPattern as MVC request attribute Description: Provide `BEST_MATCHING_PATH_PATTERN_ATTRIBUTE` for MVC requests handled with parsed patterns while keeping the existing String attribute unchanged. Closes gh-37270 Tests: `./gradlew :spring-webmvc:check`",
+    "expected_document_ids": [
+      "2aebb070-b01f-40d8-a0dc-04deb0711f89",
+      "1c9a64ee-c887-4086-a004-ee9eeba1b2ca"
+    ],
+    "expected_key_points_draft": [
+      "Expose matched PathPattern as MVC request attribute"
+    ],
+    "source_title": "Expose matched PathPattern as MVC request attribute",
+    "source_url": "https://github.com/spring-projects/spring-framework/pull/37272",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q020",
+    "reference_answer_draft": "Release: v3.5.0-M1 Tag: v3.5.0-M1 Release notes: ## :star: New Features - Add spring.validation.method.adapt-constraint-violations property [#43886](https://github.com/spring-projects/spring-boot/pull/43886) - Add support for configuring the Redis database using spring.data.redis.url [#43813](https://github.com/spring-projects/spring-boot/pull/43813) - Add support for detecting AWS Advanced JDBC Wrapper to DatabaseDriver [#43812](https://github.com/spring-projects/spring-boot/pull/43812) - Remove APIs that were deprecated for removal in 3.5 [#43788](https://github.com/spring-projects/spring-boot/issues/43788) - Switch relevant Assert calls to throw IllegalStateException rather than IllegalArgumentException [#43779](https://github.com/spring-projects/spring-boot/issues/43779) - Add support for ALLOW\\_EMPTY\\_PASSWORD when using bitnami/postgresql with Docker Compose [#43771](https://github.com/spring-projects/spring-boot/pull/43771) - Add marker information to ECS structured logging [",
+    "expected_document_ids": [
+      "a1009c5c-3781-455f-8e1e-d3600b8546ca",
+      "1c9a64ee-c887-4086-a004-ee9eeba1b2ca"
+    ],
+    "expected_key_points_draft": [
+      "v3.5.0-M1"
+    ],
+    "source_title": "v3.5.0-M1",
+    "source_url": "https://github.com/spring-projects/spring-boot/releases/tag/v3.5.0-M1",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q021",
+    "reference_answer_draft": "Spring Framework Core Technologies The IoC Container The IoC Container This chapter covers Spring’s Inversion of Control (IoC) container. Section Summary Introduction to the Spring IoC Container and Beans Container Overview Bean Overview Dependencies Bean Scopes Customizing the Nature of a Bean Bean Definition Inheritance Container Extension Points Annotation-based Container Configuration Classpath Scanning and Managed Components Using JSR-330 Standard Annotations Java-based Container Configuration Environment Abstraction Registering a LoadTimeWeaver Additional Capabilities of the ApplicationContext The BeanFactory API Core Technologies Introduction to the Spring IoC Container and Beans",
+    "expected_document_ids": [
+      "1c9a64ee-c887-4086-a004-ee9eeba1b2ca"
+    ],
+    "expected_key_points_draft": [
+      "The IoC Container :: Spring Framework"
+    ],
+    "source_title": "The IoC Container :: Spring Framework",
+    "source_url": "https://docs.spring.io/spring-framework/reference/core/beans.html",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q022",
+    "reference_answer_draft": "Release: 8.12 RC1 Tag: 8.12-rc1 Release notes: This is the first Release Candidate of Redis 8.12 in Redis Open Source. Release Candidates are feature-complete pre-releases. Pre-releases are not suitable for production use. ### Headlines: Redis 8.12 introduces new features and performance improvements. ### Operating systems we test Redis 8.12 on - Ubuntu 22.04 (Jammy Jellyfish), 24.04 (Noble Numbat), 26.04 (Resolute Raccoon) - Rocky Linux 8.10, 9.7, 10.1 - AlmaLinux 8.10, 9.7, 10.1 - Debian 12.13 (Bookworm), Debian 13.4 (Trixie) - Alpine 3.23 - macOS 14.8.4 (Sonoma), 15.7.4 (Sequoia), 26.3 (Tahoe) - for both Intel and ARM ### Security fixes - RediSearch/RediSearch#10073 Indexed value hashing is now collision-resistant, preventing HashDoS-style index degradation from adversarial input. (MOD-14459) - RediSearch/RediSearch#11202 Incomplete UTF-8 characters no longer reads out of bounds in indexed TEXT fields. (MOD-18088) ### New Features - #15331 Compressed",
+    "expected_document_ids": [
+      "d1a8777a-f0be-48cb-ab5c-81b70e57dbfc",
+      "47957f74-c603-4995-8880-a9a371bd828a"
+    ],
+    "expected_key_points_draft": [
+      "8.12 RC1"
+    ],
+    "source_title": "8.12 RC1",
+    "source_url": "https://github.com/redis/redis/releases/tag/8.12-rc1",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q023",
+    "reference_answer_draft": "Graceful Shutdown Graceful shutdown is enabled by default with all three embedded web servers (Jetty, Reactor Netty, and Tomcat) and with both reactive and servlet-based web applications. It occurs as part of closing the application context and is performed in the earliest phase of stopping [SmartLifecycle](https://docs.spring.io/spring-framework/docs/7.0.x/javadoc-api/org/springframework/context/SmartLifecycle.html) beans. This stop processing uses a timeout which provides a grace period during which existing requests will be allowed to complete but no new requests will be permitted. To configure the timeout period, configure the spring.lifecycle.timeout-per-shutdown-phase property, as shown in the following example: - Properties - YAML spring.lifecycle.timeout-per-shutdown-phase=20sspring: lifecycle: timeout-per-shutdown-phase: \"20s\" | | Shutdown in your IDE may be immediate rather than graceful if it does not send a proper SIGTERM signal. See the documentation of your IDE for",
+    "expected_document_ids": [
+      "01a1a9fb-cb50-4710-9da7-1a8e93e06351"
+    ],
+    "expected_key_points_draft": [
+      "Graceful Shutdown :: Spring Boot"
+    ],
+    "source_title": "Graceful Shutdown :: Spring Boot",
+    "source_url": "https://docs.spring.io/spring-boot/reference/web/graceful-shutdown.html",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q024",
+    "reference_answer_draft": "Pull Request: Bump the build-dependencies group with 6 updates Description: Bumps the build-dependencies group with 6 updates: | Package | From | To | | --- | --- | --- | | com.oracle.database.jdbc:ucp17 | `23.26.3.0.0` | `23.26.4.0.0` | | com.oracle.database.jdbc:ojdbc17 | `23.26.3.0.0` | `23.26.4.0.0` | | com.oracle.database.xml:xdb | `23.26.3.0.0` | `23.26.4.0.0` | | com.oracle.database.xml:xmlparserv2 | `23.26.3.0.0` | `23.26.4.0.0` | | [com.google.cloud:google-cloud-spanner-jdbc](https://github.com/googleapis/google-cloud-java) | `2.46.0` | `2.47.0` | | net.ltgt.errorprone | `5.1.1` | `5.2.0` | Updates `com.oracle.database.jdbc:ucp17` from 23.26.3.0.0 to 23.26.4.0.0 Updates `com.oracle.database.jdbc:ojdbc17` from 23.26.3.0.0 to 23.26.4.0.0 Updates `com.oracle.database.xml:xdb` from 23.26.3.0.0 to 23.26.4.0.0 Updates `com.oracle.database.xml:xmlparserv2` from 23.26.3.0.0 to 23.26.4.0.0 Updates `com.oracle.database.jdbc:ojdbc17` from 23.26.3.0.0 to 23.26.4.0.0 Updates `com.o",
+    "expected_document_ids": [
+      "846decff-880e-4a62-ba57-ef73303d028e"
+    ],
+    "expected_key_points_draft": [
+      "Bump the build-dependencies group with 6 updates"
+    ],
+    "source_title": "Bump the build-dependencies group with 6 updates",
+    "source_url": "https://github.com/hibernate/hibernate-orm/pull/13824",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q025",
+    "reference_answer_draft": "Release: v1.3.8.RELEASE Tag: v1.3.8.RELEASE Release notes: No release notes.",
+    "expected_document_ids": [
+      "2a6dbad4-5509-4e02-a5bf-30151b40e467",
+      "1c9a64ee-c887-4086-a004-ee9eeba1b2ca"
+    ],
+    "expected_key_points_draft": [
+      "v1.3.8.RELEASE"
+    ],
+    "source_title": "v1.3.8.RELEASE",
+    "source_url": "https://github.com/spring-projects/spring-boot/releases/tag/v1.3.8.RELEASE",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q026",
+    "reference_answer_draft": "Observability Observability is the ability to observe the internal state of a running system from the outside. It consists of the three pillars: logging, metrics and traces. For metrics and traces, Spring Boot uses [Micrometer Observation](https://docs.micrometer.io/micrometer/reference/1.17/observation). To create your own observations (which will lead to metrics and traces), you can inject an [ObservationRegistry](https://javadoc.io/doc/io.micrometer/micrometer-observation/1.17.2/io/micrometer/observation/ObservationRegistry.html). - Java - Kotlin import io.micrometer.observation.Observation; import io.micrometer.observation.ObservationRegistry; import org.springframework.stereotype.Component; @Component public class MyCustomObservation { private final ObservationRegistry observationRegistry; public MyCustomObservation(ObservationRegistry observationRegistry) { this.observationRegistry = observationRegistry; } public void doSomething() { Observation.createNotStarted(\"doSometh",
+    "expected_document_ids": [
+      "61906671-7248-42ae-9798-db3b93a67622"
+    ],
+    "expected_key_points_draft": [
+      "Observability :: Spring Boot"
+    ],
+    "source_title": "Observability :: Spring Boot",
+    "source_url": "https://docs.spring.io/spring-boot/reference/actuator/observability.html",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q027",
+    "reference_answer_draft": "Release: v2.6.0-RC1 Tag: v2.6.0-RC1 Release notes: ## :star: New Features - Expose Stackdriver's useSemanticMetricTypes property [#28403](https://github.com/spring-projects/spring-boot/pull/28403) - Expose Elastic's apiKeyCredentials property [#28400](https://github.com/spring-projects/spring-boot/pull/28400) - Do not auto-configure a UserDetailsService when an AuthenticationManagerResolver bean is present [#28361](https://github.com/spring-projects/spring-boot/pull/28361) - Provide a configuration property for enabling/disabling Spring Integration's default logging [#28355](https://github.com/spring-projects/spring-boot/pull/28355) - Disable the environment info contributor by default [#28311](https://github.com/spring-projects/spring-boot/issues/28311) - Add option to customize build cache volume names [#28292](https://github.com/spring-projects/spring-boot/pull/28292) - Log URLs for all DataSources when H2 Console is auto-configured [#28204](https://github.com/spring-projects/s",
+    "expected_document_ids": [
+      "f62816aa-136e-4d58-b805-6044f207ed7d",
+      "1c9a64ee-c887-4086-a004-ee9eeba1b2ca"
+    ],
+    "expected_key_points_draft": [
+      "v2.6.0-RC1"
+    ],
+    "source_title": "v2.6.0-RC1",
+    "source_url": "https://github.com/spring-projects/spring-boot/releases/tag/v2.6.0-RC1",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q028",
+    "reference_answer_draft": "Pull Request: Bump gradle-wrapper from 9.7.1 to 9.8.1 Description: Bumps [gradle-wrapper](https://github.com/gradle/gradle) from 9.7.1 to 9.8.1. <details> <summary>Release notes</summary> <p><em>Sourced from <a href=\"https://github.com/gradle/gradle/releases\">gradle-wrapper's releases</a>.</em></p> <blockquote> <h2>9.8.1</h2> <p>This is a patch release for Gradle 9.8.0. We recommend using 9.8.1 instead of 9.8.0.</p> <p>This release addresses three high rated vulnerabilities:</p> <ul> <li><a href=\"https://github.com/gradle/gradle/security/advisories/GHSA-mvvg-497x-hmj8\">Unauthenticated worker-to-daemon channel deserializes untrusted Java objects</a></li> <li><a href=\"https://github.com/gradle/gradle/security/advisories/GHSA-xwqc-3h47-hg64\">Deserialization of untrusted Java objects before authentication in the client - daemon communication</a></li> <li><a href=\"https://github.com/gradle/gradle/security/advisories/GHSA-j5m7-59rp-24f5\">Failure to disable repositories failing to establish",
+    "expected_document_ids": [
+      "86f0e53e-5417-4216-a1f8-d34e12f4543c"
+    ],
+    "expected_key_points_draft": [
+      "Bump gradle-wrapper from 9.7.1 to 9.8.1"
+    ],
+    "source_title": "Bump gradle-wrapper from 9.7.1 to 9.8.1",
+    "source_url": "https://github.com/hibernate/hibernate-orm/pull/13691",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q029",
+    "reference_answer_draft": "Release: 1.13.0-rc1 Tag: 1.13.0-rc1 Release notes: If you're a Mac or Windows user, the best way to install Compose and keep it up-to-date is **[Docker for Mac and Windows](https://www.docker.com/products/docker)**. Docker for Mac and Windows will automatically install the latest version of Docker Engine for you. Alternatively, you can use the usual commands to install or upgrade Compose: ``` curl -L https://github.com/docker/compose/releases/download/1.13.0-rc1/docker-compose-`uname -s`-`uname -m` > /usr/local/bin/docker-compose chmod +x /usr/local/bin/docker-compose ``` See the [install docs](https://docs.docker.com/compose/install/) for more install options and instructions. ## Compose file format compatibility matrix | Compose file format | Docker Engine | | --- | --- | | 3.0 &ndash; 3.2 | 1.13.0+ | | 2.2 | 1.13.0+ | | 2.1 | 1.12.0+ | | 2.0 | 1.10.0+ | | 1.0 | 1.9.1+ | ## Changes ### Breaking changes - `docker-compose up` now resets a service's",
+    "expected_document_ids": [
+      "17479061-4f87-402b-af2c-b53f13596ff1"
+    ],
+    "expected_key_points_draft": [
+      "1.13.0-rc1"
+    ],
+    "source_title": "1.13.0-rc1",
+    "source_url": "https://github.com/docker/compose/releases/tag/1.13.0-rc1",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q030",
+    "reference_answer_draft": "Cross Site Request Forgery (CSRF) In an application where end users can [log in](../authentication/index.html), it is important to consider how to protect against [Cross Site Request Forgery (CSRF)](../../features/exploits/csrf.html#csrf). Spring Security protects against CSRF attacks by default for [unsafe HTTP methods](../../features/exploits/csrf.html#csrf-protection-read-only), such as a POST request, so no additional code is necessary. You can specify the default configuration explicitly using the following: - Java - Kotlin - XML @Configuration @EnableWebSecurity public class SecurityConfig { @Bean public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception { http // ... .csrf(Customizer.withDefaults()); return http.build(); } }import org.springframework.security.config.annotation.web.invoke @Configuration @EnableWebSecurity class SecurityConfig { @Bean open fun securityFilterChain(http: HttpSecurity): SecurityFilterChain { http",
+    "expected_document_ids": [
+      "8b6f57c4-a1e2-4560-9046-c7dcfccc539f",
+      "00cede1b-622c-4df4-abde-cb1d412afcea"
+    ],
+    "expected_key_points_draft": [
+      "Cross Site Request Forgery (CSRF) :: Spring Security"
+    ],
+    "source_title": "Cross Site Request Forgery (CSRF) :: Spring Security",
+    "source_url": "https://docs.spring.io/spring-security/reference/servlet/exploits/csrf.html",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q031",
+    "reference_answer_draft": "Issue: [BUG] Bloom: explicit EXPANSION cannot override a zero configured default Description: An explicit positive `EXPANSION` does not override a configured `bf-expansion-factor` of `0`. This behavior already exists in RedisBloom at commit `f83f0ad94c4d7fcac14b9e829d9522fe05542ecf` and is preserved by the native Bloom migration in #16149. Track the behavior change separately from that migration. ### Reproduction On a server with Bloom support from #16149, set: ```text CONFIG SET bf-expansion-factor 0 BF.RESERVE reserve-key 0.01 10 EXPANSION 2 BF.INSERT insert-key CAPACITY 10 ERROR 0.01 EXPANSION 2 ITEMS first BF.INFO insert-key ``` Use fresh keys. Restore the previous configuration after testing. ### Actual behavior - `BF.RESERVE` rejects the command with `Nonscaling filters cannot expand`. - `BF.INSERT` creates a non-scaling filter despite the explicit positive expansion; once full, it cannot grow. ### Expected behavior An explicit `EXPANSION 2` should override the configure",
+    "expected_document_ids": [
+      "d5f93b73-99b3-4a3e-b592-bd08f05a7784",
+      "47957f74-c603-4995-8880-a9a371bd828a"
+    ],
+    "expected_key_points_draft": [
+      "[BUG] Bloom: explicit EXPANSION cannot override a zero configured default"
+    ],
+    "source_title": "[BUG] Bloom: explicit EXPANSION cannot override a zero configured default",
+    "source_url": "https://github.com/redis/redis/issues/16170",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q032",
+    "reference_answer_draft": "Pull Request: feat(tracing): surface otel shutdown errors via --debug Description: **What I did** The tracer shutdown/flush error in `wrapRunE` was always discarded, making it impossible to diagnose tracing issues (e.g. a misconfigured or unreachable OTLP endpoint) without instrumenting the code. ~~Originally fixed this with a new `COMPOSE_OTEL_DEBUG` env var~~ — per review feedback, routed it through the existing `--debug`/`-D` mechanism instead: - the previously-discarded `tracingShutdown(ctx)` error now goes through `logrus.WithError(err).Debug(...)`, which is already gated by `--debug`/`-D` via logrus's own log level — no explicit check needed - also removed `internal/tracing`'s custom `otel.ErrorHandler` and the `COMPOSE_OTEL_DEBUG` env var entirely: `docker/cli`'s own plugin framework (`plugin.Run()`) already installs `otel.SetErrorHandler(debug.OTELErrorHandler)` at startup, which runs *after* our package's `init()` and was silently clobbering our handler — so it had never ac",
+    "expected_document_ids": [
+      "6553dad9-d3e8-4472-9119-0d6501595ccb"
+    ],
+    "expected_key_points_draft": [
+      "feat(tracing): surface otel shutdown errors via --debug"
+    ],
+    "source_title": "feat(tracing): surface otel shutdown errors via --debug",
+    "source_url": "https://github.com/docker/compose/pull/14152",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q033",
+    "reference_answer_draft": "Creating Your Own Auto-configuration If you work in a company that develops shared libraries, or if you work on an open-source or commercial library, you might want to develop your own auto-configuration. Auto-configuration classes can be bundled in external jars and still be picked up by Spring Boot. Auto-configuration can be associated to a “starter” that provides the auto-configuration code as well as the typical libraries that you would use with it. We first cover what you need to know to build your own auto-configuration and then we move on to the [typical steps required to create a custom starter](#features.developing-auto-configuration.custom-starter). Classes that implement auto-configuration are annotated with [@AutoConfiguration](https://docs.spring.io/spring-boot/4.1.2/api/java/org/springframework/boot/autoconfigure/AutoConfiguration.html). This annotation itself is meta-annotated with [@Configuration](https://docs.spring.io/spring-framework/docs/7.0.x/javadoc-api/org/spring",
+    "expected_document_ids": [
+      "e6f06081-3ab9-44d3-8c67-7149fdc9e818",
+      "d8b10206-274b-4262-8e8c-397c93ab7f06"
+    ],
+    "expected_key_points_draft": [
+      "Creating Your Own Auto-configuration :: Spring Boot"
+    ],
+    "source_title": "Creating Your Own Auto-configuration :: Spring Boot",
+    "source_url": "https://docs.spring.io/spring-boot/reference/features/developing-auto-configuration.html",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q034",
+    "reference_answer_draft": "Mapping Requests This section discusses request mapping for annotated controllers. @RequestMapping The @RequestMapping annotation is used to map requests to controllers methods. It has various attributes to match by URL, HTTP method, request parameters, headers, and media types. You can use it at the class level to express shared mappings or at the method level to narrow down to a specific endpoint mapping. There are also HTTP method specific shortcut variants of @RequestMapping: - @GetMapping - @PostMapping - @PutMapping - @DeleteMapping - @PatchMapping The preceding annotations are [Custom Annotations](#webflux-ann-requestmapping-composed) that are provided because, arguably, most controller methods should be mapped to a specific HTTP method versus using @RequestMapping, which, by default, matches to all HTTP methods. At the same time, a @RequestMapping is still needed at the class level to express shared mappings. | | @RequestMapping cannot be used in conjunction with other @Reques",
+    "expected_document_ids": [
+      "41491efa-a7e6-42a6-9510-3189fc96f908"
+    ],
+    "expected_key_points_draft": [
+      "Mapping Requests :: Spring Framework"
+    ],
+    "source_title": "Mapping Requests :: Spring Framework",
+    "source_url": "https://docs.spring.io/spring-framework/reference/7.0/web/webflux/controller/ann-requestmapping.html",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q035",
+    "reference_answer_draft": "Issue: Upgrade to Micrometer 1.16.9 Description: No additional description provided.",
+    "expected_document_ids": [
+      "1e063d10-5e93-4c74-92c6-73a293012dc2",
+      "1c9a64ee-c887-4086-a004-ee9eeba1b2ca"
+    ],
+    "expected_key_points_draft": [
+      "Upgrade to Micrometer 1.16.9"
+    ],
+    "source_title": "Upgrade to Micrometer 1.16.9",
+    "source_url": "https://github.com/spring-projects/spring-framework/issues/37668",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q036",
+    "reference_answer_draft": "Pull Request: Fix AssertJ assertions that never assert Description: Several tests called `assertThat(..)` without any check chained on, or added `withFailMessage(..)` after the assertion had already run, so the check or its message had no effect. Where a description was given, use `as(..)` rather than `withFailMessage(..)`, so failures keep the actual and expected values. Where the fail message was the expected exception message, check it with `hasMessage(..)`. Assert the Strict-Transport-Security header values directly, rather than a boolean from `containsHeaderValue(..)`. Making these assert surfaced test mistakes that were hidden before: - `MessageDigestPasswordEncoderTests testBase64` and `test256` configured an encoder that was never used; they now assert against it, with the Base64 and SHA-256 hashes of the salted password. - `LdapShaPasswordEncoderTests correctPrefixCaseIsUsed` configured the previous encoder instead of the unsalted one, and expected `{SSHA}` where an",
+    "expected_document_ids": [
+      "d91945dc-8e2c-4d1c-9f3e-9ebf5adee175",
+      "00cede1b-622c-4df4-abde-cb1d412afcea"
+    ],
+    "expected_key_points_draft": [
+      "Fix AssertJ assertions that never assert"
+    ],
+    "source_title": "Fix AssertJ assertions that never assert",
+    "source_url": "https://github.com/spring-projects/spring-security/pull/19836",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q037",
+    "reference_answer_draft": "Issue: [NEW] Reusable point-in-time read views for multi-command queries Description: **The problem/use-case that the feature addresses** Analytical clients need to read Redis data in bounded batches while application writers continue, with every batch observing one consistent logical point in time. This includes discovering keys with SCAN and subsequently reading HASH values, rather than only a fixed set of keys known before the read begins. Redis already supports point-in-time persistence snapshots through RDB/BGSAVE and isolated execution of a command group through MULTI/EXEC. The request here is for a reusable query read view across successive commands. SCAN's documented iteration guarantees do not preserve the values returned by later reads against concurrent changes. For example, on one instance (or within one permitted transaction slot): 1. Two HASHes, `acct:{demo}:a` and `acct:{demo}:b`, each have balance 100. 2. A reader fetches A and sees 100. 3. A writer atomically chan",
+    "expected_document_ids": [
+      "e8b0abf3-117d-442a-a535-3c45758a7f70",
+      "47957f74-c603-4995-8880-a9a371bd828a"
+    ],
+    "expected_key_points_draft": [
+      "[NEW] Reusable point-in-time read views for multi-command queries"
+    ],
+    "source_title": "[NEW] Reusable point-in-time read views for multi-command queries",
+    "source_url": "https://github.com/redis/redis/issues/16180",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q038",
+    "reference_answer_draft": "Web Spring Boot is well suited for web application development. You can create a self-contained HTTP server by using embedded Tomcat, Jetty, or Netty. Most web applications use the spring-boot-starter-webmvc module to get up and running quickly. You can also choose to build reactive web applications by using the spring-boot-starter-webflux module. If you have not yet developed a Spring Boot web application, you can follow the “Hello World!” example in the [Getting started](../../tutorial/first-application/index.html) section.",
+    "expected_document_ids": [
+      "598ab160-6973-4a5b-b3c5-45b609c33c39"
+    ],
+    "expected_key_points_draft": [
+      "Web :: Spring Boot"
+    ],
+    "source_title": "Web :: Spring Boot",
+    "source_url": "https://docs.spring.io/spring-boot/reference/web/index.html",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q039",
+    "reference_answer_draft": "Spring HATEOAS If you develop a RESTful API that makes use of hypermedia, Spring Boot provides auto-configuration for Spring HATEOAS that works well with most applications. The auto-configuration replaces the need to use [@EnableHypermediaSupport](https://docs.spring.io/spring-hateoas/docs/3.1.x/api/org/springframework/hateoas/config/EnableHypermediaSupport.html) and registers a number of beans to ease building hypermedia-based applications, including a [LinkDiscoverers](https://docs.spring.io/spring-hateoas/docs/3.1.x/api/org/springframework/hateoas/client/LinkDiscoverers.html) (for client side support) and an [JsonMapper](https://javadoc.io/doc/tools.jackson.core/jackson-databind/3.1.7/tools.jackson.databind/tools/jackson/databind/json/JsonMapper.html) configured to correctly marshal responses into the desired representation. The [JsonMapper](https://javadoc.io/doc/tools.jackson.core/jackson-databind/3.1.7/tools.jackson.databind/tools/jackson/databind/json/JsonMapper.html) is customi",
+    "expected_document_ids": [
+      "e2ddd84a-5111-491b-b61c-9e388c99b651"
+    ],
+    "expected_key_points_draft": [
+      "Spring HATEOAS :: Spring Boot"
+    ],
+    "source_title": "Spring HATEOAS :: Spring Boot",
+    "source_url": "https://docs.spring.io/spring-boot/reference/web/spring-hateoas.html",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q040",
+    "reference_answer_draft": "Issue: Upgrade to Hibernate 7.4.14.Final Description: No additional description provided.",
+    "expected_document_ids": [
+      "e2fed761-19f4-4ad4-8cf0-10c5b23fd15d",
+      "bf8e684b-4582-4286-b409-3ac26c6c2816"
+    ],
+    "expected_key_points_draft": [
+      "Upgrade to Hibernate 7.4.14.Final"
+    ],
+    "source_title": "Upgrade to Hibernate 7.4.14.Final",
+    "source_url": "https://github.com/spring-projects/spring-data-jpa/issues/4411",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q041",
+    "reference_answer_draft": "Release: v5.1.5.RELEASE Tag: v5.1.5.RELEASE Release notes: ## :star: New Features - Fix for ScriptUtils failure when '--' occurs inside a multi-line comment on the same line as '*/' [#22392](https://github.com/spring-projects/spring-framework/pull/22392) - InjectionPoint autowiring throws exception for @Resource beans autowired by name [#22359](https://github.com/spring-projects/spring-framework/issues/22359) - PathMatchingResourcePatternResolver may double-wrap jar: URLs [#22346](https://github.com/spring-projects/spring-framework/issues/22346) - mariadb-java-client 2.4.0 productName changed: breaks Spring Batch [#22344](https://github.com/spring-projects/spring-framework/issues/22344) - SpringEL should not throw IllegalAccessError for invalid assignment [#22336](https://github.com/spring-projects/spring-framework/issues/22336) - Avoid duplicate call to findAnnotations in DefaultListableBeanFactory.findAnnotationOnBean [#22318](https://github.com/spring-projects/spring-frame",
+    "expected_document_ids": [
+      "67051a43-71c4-4205-b532-0b5d7eb58f9c",
+      "1c9a64ee-c887-4086-a004-ee9eeba1b2ca"
+    ],
+    "expected_key_points_draft": [
+      "v5.1.5.RELEASE"
+    ],
+    "source_title": "v5.1.5.RELEASE",
+    "source_url": "https://github.com/spring-projects/spring-framework/releases/tag/v5.1.5.RELEASE",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q042",
+    "reference_answer_draft": "Release: v3.3.11 Tag: v3.3.11 Release notes: ## :lady_beetle: Bug Fixes - Spring Boot with native image container image build fails on podman due to directory permissions [#45233](https://github.com/spring-projects/spring-boot/issues/45233) - MessageSourceMessageInterpolator does not replace a parameter when the message matches its code [#45212](https://github.com/spring-projects/spring-boot/pull/45212) - IntegrationMbeanExporter is not eligible for getting processed by all BeanPostProcessors warnings are shown when using JMX [#45186](https://github.com/spring-projects/spring-boot/issues/45186) - OAuth2AuthorizationServerJwtAutoConfiguration uses `@ConditionalOnClass` incorrectly [#45177](https://github.com/spring-projects/spring-boot/issues/45177) - ImagePlatform can cause \"OS must not be empty\" IllegalArgumentException [#45152](https://github.com/spring-projects/spring-boot/issues/45152) - MongoDB's dependency management is missing Kotlin coroutine driver modules [#45018](h",
+    "expected_document_ids": [
+      "a406d8bb-1112-4129-b923-6b2fb06a7570",
+      "1c9a64ee-c887-4086-a004-ee9eeba1b2ca"
+    ],
+    "expected_key_points_draft": [
+      "v3.3.11"
+    ],
+    "source_title": "v3.3.11",
+    "source_url": "https://github.com/spring-projects/spring-boot/releases/tag/v3.3.11",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q043",
+    "reference_answer_draft": "Pull Request: MINOR: Remove unused private methods in TaskManager Description: Remove the unused `updateInputPartitionsOfStandbyTaskIfTheyChanged` in `TaskManager`. Its last caller was removed in KAFKA-19434 (#20749), which creates new tasks from the startup state instead of reusing the startup standby tasks. Also remove the unreferenced `standbyTaskIterable` helper. Its callers were replaced in KAFKA-19960 (#21365).",
+    "expected_document_ids": [
+      "f6a0720b-625e-4859-bdd5-fbfb5f755e39",
+      "ac662af7-597f-446e-b3dc-f7ef9b7642c3"
+    ],
+    "expected_key_points_draft": [
+      "MINOR: Remove unused private methods in TaskManager"
+    ],
+    "source_title": "MINOR: Remove unused private methods in TaskManager",
+    "source_url": "https://github.com/apache/kafka/pull/24180",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q044",
+    "reference_answer_draft": "Pull Request: KAFKA-21292: Update docs of MockConsumer to use RebalanceListener Description: Update MockConsumer Javadocs to reference `RebalanceListener` The Javadocs for `MockConsumer#losePartitions` referenced `ConsumerRebalanceListener`, while the callbacks are handled by `RebalanceListener`. Update the links to point to the correct listener type. Reviewers: Andrew Schofield <aschofield@confluent.io>",
+    "expected_document_ids": [
+      "75a92988-c5f7-4110-9ca3-569d48c11fab",
+      "ac662af7-597f-446e-b3dc-f7ef9b7642c3"
+    ],
+    "expected_key_points_draft": [
+      "KAFKA-21292: Update docs of MockConsumer to use RebalanceListener"
+    ],
+    "source_title": "KAFKA-21292: Update docs of MockConsumer to use RebalanceListener",
+    "source_url": "https://github.com/apache/kafka/pull/23930",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q045",
+    "reference_answer_draft": "Pull Request: KAFKA-21462: Exclude empty partitions of unavailable brokers from adaptive partitioning Description: ### The issue With `partitioner.availability.timeout.ms` set a broker that has not been drainable for longer than the timeout should have its partitions excluded from adaptive partitioning. Only its partitions with queued batches were excluded. Its empty partitions stayed in and because the partitioner favours short queues they were among the most likely to be picked. So keyless records went to the broker that had just been marked unavailable. ### Why it happened `RecordAccumulator#partitionReady` adds a partition to the load stats before it checks the deque and an empty deque `continue`s before the availability check is reached. When an excluded partition gave its slot back with `--queueSizesIndex` the next empty partition also reused the slot and inherited its queue size. This dates from KIP-794 (KAFKA-10888). ### The fix - Check the leader's availability (moved to",
+    "expected_document_ids": [
+      "b77c84f1-4b37-4e66-9fab-37c6d3feaf0c",
+      "ac662af7-597f-446e-b3dc-f7ef9b7642c3"
+    ],
+    "expected_key_points_draft": [
+      "KAFKA-21462: Exclude empty partitions of unavailable brokers from adaptive partitioning"
+    ],
+    "source_title": "KAFKA-21462: Exclude empty partitions of unavailable brokers from adaptive partitioning",
+    "source_url": "https://github.com/apache/kafka/pull/24167",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q046",
+    "reference_answer_draft": "Pull Request: test(e2e): reproduce --project-directory ignored on an oci:// project (#14224) Description: ## What this PR does, in one sentence `docker compose -f oci://... --project-directory DIR` must resolve a relative volume path against `DIR`, not against the local copy compose downloaded the artifact into. ## Context Reported in #14224: an OCI artifact whose service declares a relative bind mount ends up with that mount resolved under `~/.cache/docker-compose/<digest>/...` instead of the directory the user explicitly passed via `--project-directory`. Root cause was in compose-go — `LoadConfigFiles` couldn't tell an explicit working dir from a defaulted one once it reached the loader as a plain string, so a remote resource loader (git, oci) overrode it the same way it would a default. The fix landed in compose-spec/compose-go#930, now merged, with this PR's compose-go pin bumped past it. ## What the PR brings - `TestOciRemoteProjectDirectory` (`pkg/e2e/remote_oci_test.go`):",
+    "expected_document_ids": [
+      "f64bfefc-defb-452a-b60b-322916355979"
+    ],
+    "expected_key_points_draft": [
+      "test(e2e): reproduce --project-directory ignored on an oci:// project (#14224)"
+    ],
+    "source_title": "test(e2e): reproduce --project-directory ignored on an oci:// project (#14224)",
+    "source_url": "https://github.com/docker/compose/pull/14234",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q047",
+    "reference_answer_draft": "Pull Request: MOD-18223: Reject DEBUG RELOAD from loading a stale background snapshot Description: DEBUG RELOAD can save the current dataset, then load an older snapshot if an already-running BGSAVE child replaces the same RDB file between the save and load. A controlled interleaving with a plain string reproduces this: BGSAVE snapshots `before`, SET changes it to `after`, and DEBUG RELOAD returns OK with the value back at `before`. Reject DEBUG RELOAD when it saves first and an RDB child is active, before saving or flushing data. Preserve NOSAVE, which deliberately reads an existing on-disk snapshot rather than saving current state. This matches SAVE's existing background-save guard; callers can retry once persistence is idle. The regression covers rejection of default reload, NOFLUSH and MERGE, verifies writes survive rejection, verifies NOSAVE remains usable during BGSAVE, and verifies a subsequent idle reload succeeds. Validation: the regression fails on the unpatched core (expe",
+    "expected_document_ids": [
+      "6bccd486-cc1a-4797-9253-dedf633619d9",
+      "47957f74-c603-4995-8880-a9a371bd828a"
+    ],
+    "expected_key_points_draft": [
+      "MOD-18223: Reject DEBUG RELOAD from loading a stale background snapshot"
+    ],
+    "source_title": "MOD-18223: Reject DEBUG RELOAD from loading a stale background snapshot",
+    "source_url": "https://github.com/redis/redis/pull/15949",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q048",
+    "reference_answer_draft": "Issue: Upgrade to ActiveMQ 6.3.3 Description: Upgrade to [ActiveMQ 6.3.3](https://activemq.apache.org/components/classic/download/classic-06-03-03).",
+    "expected_document_ids": [
+      "f3b57caf-eec7-4636-8435-25f00bfc468d",
+      "1c9a64ee-c887-4086-a004-ee9eeba1b2ca"
+    ],
+    "expected_key_points_draft": [
+      "Upgrade to ActiveMQ 6.3.3"
+    ],
+    "source_title": "Upgrade to ActiveMQ 6.3.3",
+    "source_url": "https://github.com/spring-projects/spring-boot/issues/52594",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q049",
+    "reference_answer_draft": "Transaction Management Comprehensive transaction support is among the most compelling reasons to use the Spring Framework. The Spring Framework provides a consistent abstraction for transaction management that delivers the following benefits: - A consistent programming model across different transaction APIs, such as Java Transaction API (JTA), JDBC, Hibernate, and the Java Persistence API (JPA). - Support for [declarative transaction management](transaction/declarative.html). - A simpler API for [programmatic](transaction/programmatic.html) transaction management than complex transaction APIs, such as JTA. - Excellent integration with Spring’s data access abstractions. The following sections describe the Spring Framework’s transaction features and technologies: - [Advantages of the Spring Framework’s transaction support model](transaction/motivation.html) describes why you would use the Spring Framework’s transaction abstraction instead of EJB Container-Managed Transactions (CMT) or c",
+    "expected_document_ids": [
+      "5cde476b-a172-4e1f-b890-c66147a8e2f7"
+    ],
+    "expected_key_points_draft": [
+      "Transaction Management :: Spring Framework"
+    ],
+    "source_title": "Transaction Management :: Spring Framework",
+    "source_url": "https://docs.spring.io/spring-framework/reference/data-access/transaction.html",
+    "verification_status": "needs_manual_review_full_document"
+  },
+  {
+    "query_id": "q050",
+    "reference_answer_draft": "Pull Request: Bump Homebrew/actions/setup-homebrew from 7657c9512f50e1c35b640971116425935bab3eea to 18fcb8e3e06b4247c676c506750dc95ea7226479 Description: Bumps [Homebrew/actions/setup-homebrew](https://github.com/homebrew/actions) from 7657c9512f50e1c35b640971116425935bab3eea to 18fcb8e3e06b4247c676c506750dc95ea7226479. <details> <summary>Changelog</summary> <p><em>Sourced from <a href=\"https://github.com/Homebrew/actions/blob/main/release.test.mts\">Homebrew/actions/setup-homebrew's changelog</a>.</em></p> <blockquote> <p>import assert from &quot;node:assert/strict&quot;; import { execFileSync, spawnSync } from &quot;node:child_process&quot;; import { appendFileSync, mkdtempSync, readFileSync, rmSync, writeFileSync, } from &quot;node:fs&quot;; import { tmpdir } from &quot;node:os&quot;; import { join } from &quot;node:path&quot;; import { fileURLToPath } from &quot;node:url&quot;; import test from &quot;node:test&quot;; import * as yaml from &quot;js-yaml&quot;;</p> <p>type ActionStep",
+    "expected_document_ids": [
+      "1e37d27b-719f-4831-940c-172658df39cd",
+      "1c9a64ee-c887-4086-a004-ee9eeba1b2ca"
+    ],
+    "expected_key_points_draft": [
+      "Bump Homebrew/actions/setup-homebrew from 7657c9512f50e1c35b640971116425935bab3eea to 18fcb8e3e06b4247c676c506750dc95ea7226479"
+    ],
+    "source_title": "Bump Homebrew/actions/setup-homebrew from 7657c9512f50e1c35b640971116425935bab3eea to 18fcb8e3e06b4247c676c506750dc95ea7226479",
+    "source_url": "https://github.com/spring-projects/spring-boot/pull/50938",
+    "verification_status": "needs_manual_review_full_document"
+  }
+]

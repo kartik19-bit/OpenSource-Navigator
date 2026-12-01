@@ -1,0 +1,66 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    container_name: opensource-navigator-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: opensource_navigator
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d opensource_navigator"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  api:
+    container_name: opensource-navigator-api
+    image: opensource-navigator-api:latest
+    build:
+      context: .
+      dockerfile_inline: |
+        FROM python:3.13-slim
+        WORKDIR /app
+        ENV PYTHONDONTWRITEBYTECODE=1
+        ENV PYTHONUNBUFFERED=1
+        COPY requirements.txt .
+        # Install CPU-only PyTorch first to avoid downloading 4GB of unused Nvidia CUDA drivers
+        RUN pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu
+        RUN pip install --no-cache-dir -r requirements.txt
+        # Pre-download model weights into the image during build so it never downloads at runtime
+        RUN python -c "from sentence_transformers import SentenceTransformer, CrossEncoder; \
+            SentenceTransformer('BAAI/bge-small-en-v1.5', device='cpu'); \
+            CrossEncoder('BAAI/bge-reranker-base', device='cpu')"
+        COPY . .
+        EXPOSE 8000
+        ENV HF_HUB_OFFLINE=1
+        ENV TRANSFORMERS_OFFLINE=1
+        CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      - DATABASE_URL=postgresql+psycopg://postgres:postgres@postgres:5432/opensource_navigator
+      - HF_HUB_OFFLINE=1
+      - TRANSFORMERS_OFFLINE=1
+    dns:
+      - 8.8.8.8
+      - 1.1.1.1
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    restart: unless-stopped
+
+volumes:
+  postgres_data:

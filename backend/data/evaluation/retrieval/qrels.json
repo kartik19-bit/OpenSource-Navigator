@@ -1,0 +1,1772 @@
+[
+  {
+    "query_id": "q001",
+    "relevant_documents": [
+      {
+        "document_id": "90e83ae0-967f-4d39-8d90-00e6779445d7",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q002",
+    "relevant_documents": [
+      {
+        "document_id": "88c2cefb-fc2d-4fac-919c-7d50fe46125a",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q003",
+    "relevant_documents": [
+      {
+        "document_id": "ab699a73-f299-4570-a625-cef60b18e7de",
+        "relevance": 3
+      },
+      {
+        "document_id": "47957f74-c603-4995-8880-a9a371bd828a",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q004",
+    "relevant_documents": [
+      {
+        "document_id": "005b7a06-280b-45f0-bc81-2f919c3d005f",
+        "relevance": 3
+      },
+      {
+        "document_id": "bf8e684b-4582-4286-b409-3ac26c6c2816",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q005",
+    "relevant_documents": [
+      {
+        "document_id": "20a9f260-ae17-4622-b830-801abd169bfd",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q006",
+    "relevant_documents": [
+      {
+        "document_id": "49239b18-e3b0-41fd-b2ec-65017311be04",
+        "relevance": 3
+      },
+      {
+        "document_id": "47957f74-c603-4995-8880-a9a371bd828a",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q007",
+    "relevant_documents": [
+      {
+        "document_id": "87e16936-699f-4952-b3d9-034f767743c2",
+        "relevance": 3
+      },
+      {
+        "document_id": "bf8e684b-4582-4286-b409-3ac26c6c2816",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q008",
+    "relevant_documents": [
+      {
+        "document_id": "95b19c40-88ff-461b-ac08-69161f402f95",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q009",
+    "relevant_documents": [
+      {
+        "document_id": "76c314b2-a502-48fb-a9ee-1b69adc32c75",
+        "relevance": 3
+      },
+      {
+        "document_id": "00cede1b-622c-4df4-abde-cb1d412afcea",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q010",
+    "relevant_documents": [
+      {
+        "document_id": "1209915c-f03f-4627-9285-290dc241fd12",
+        "relevance": 3
+      },
+      {
+        "document_id": "00cede1b-622c-4df4-abde-cb1d412afcea",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q011",
+    "relevant_documents": [
+      {
+        "document_id": "0de60984-addc-4bcb-b8a7-8e1303de66f8",
+        "relevance": 3
+      },
+      {
+        "document_id": "ac662af7-597f-446e-b3dc-f7ef9b7642c3",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q012",
+    "relevant_documents": [
+      {
+        "document_id": "810778fe-aa5c-4732-8c07-aa393bb1ed96",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q013",
+    "relevant_documents": [
+      {
+        "document_id": "54386079-b581-4142-acf8-2fd4b6b2e508",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q014",
+    "relevant_documents": [
+      {
+        "document_id": "6aea2729-1ce3-4b1f-9b2c-39706e293931",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q015",
+    "relevant_documents": [
+      {
+        "document_id": "1251bad5-8289-4ef6-a399-c6bb93913e7e",
+        "relevance": 3
+      },
+      {
+        "document_id": "47957f74-c603-4995-8880-a9a371bd828a",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q016",
+    "relevant_documents": [
+      {
+        "document_id": "5f49126e-dfc5-4048-b0c2-dd58246f7202",
+        "relevance": 3
+      },
+      {
+        "document_id": "00cede1b-622c-4df4-abde-cb1d412afcea",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q017",
+    "relevant_documents": [
+      {
+        "document_id": "24667d41-6dd5-4b8a-9e70-9376a42c5201",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q018",
+    "relevant_documents": [
+      {
+        "document_id": "bf8e684b-4582-4286-b409-3ac26c6c2816",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q019",
+    "relevant_documents": [
+      {
+        "document_id": "2aebb070-b01f-40d8-a0dc-04deb0711f89",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q020",
+    "relevant_documents": [
+      {
+        "document_id": "a1009c5c-3781-455f-8e1e-d3600b8546ca",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q021",
+    "relevant_documents": [
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q022",
+    "relevant_documents": [
+      {
+        "document_id": "d1a8777a-f0be-48cb-ab5c-81b70e57dbfc",
+        "relevance": 3
+      },
+      {
+        "document_id": "47957f74-c603-4995-8880-a9a371bd828a",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q023",
+    "relevant_documents": [
+      {
+        "document_id": "01a1a9fb-cb50-4710-9da7-1a8e93e06351",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q024",
+    "relevant_documents": [
+      {
+        "document_id": "846decff-880e-4a62-ba57-ef73303d028e",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q025",
+    "relevant_documents": [
+      {
+        "document_id": "2a6dbad4-5509-4e02-a5bf-30151b40e467",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q026",
+    "relevant_documents": [
+      {
+        "document_id": "61906671-7248-42ae-9798-db3b93a67622",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q027",
+    "relevant_documents": [
+      {
+        "document_id": "f62816aa-136e-4d58-b805-6044f207ed7d",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q028",
+    "relevant_documents": [
+      {
+        "document_id": "86f0e53e-5417-4216-a1f8-d34e12f4543c",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q029",
+    "relevant_documents": [
+      {
+        "document_id": "17479061-4f87-402b-af2c-b53f13596ff1",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q030",
+    "relevant_documents": [
+      {
+        "document_id": "8b6f57c4-a1e2-4560-9046-c7dcfccc539f",
+        "relevance": 3
+      },
+      {
+        "document_id": "00cede1b-622c-4df4-abde-cb1d412afcea",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q031",
+    "relevant_documents": [
+      {
+        "document_id": "d5f93b73-99b3-4a3e-b592-bd08f05a7784",
+        "relevance": 3
+      },
+      {
+        "document_id": "47957f74-c603-4995-8880-a9a371bd828a",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q032",
+    "relevant_documents": [
+      {
+        "document_id": "6553dad9-d3e8-4472-9119-0d6501595ccb",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q033",
+    "relevant_documents": [
+      {
+        "document_id": "e6f06081-3ab9-44d3-8c67-7149fdc9e818",
+        "relevance": 3
+      },
+      {
+        "document_id": "d8b10206-274b-4262-8e8c-397c93ab7f06",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q034",
+    "relevant_documents": [
+      {
+        "document_id": "41491efa-a7e6-42a6-9510-3189fc96f908",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q035",
+    "relevant_documents": [
+      {
+        "document_id": "1e063d10-5e93-4c74-92c6-73a293012dc2",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q036",
+    "relevant_documents": [
+      {
+        "document_id": "d91945dc-8e2c-4d1c-9f3e-9ebf5adee175",
+        "relevance": 3
+      },
+      {
+        "document_id": "00cede1b-622c-4df4-abde-cb1d412afcea",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q037",
+    "relevant_documents": [
+      {
+        "document_id": "e8b0abf3-117d-442a-a535-3c45758a7f70",
+        "relevance": 3
+      },
+      {
+        "document_id": "47957f74-c603-4995-8880-a9a371bd828a",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q038",
+    "relevant_documents": [
+      {
+        "document_id": "598ab160-6973-4a5b-b3c5-45b609c33c39",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q039",
+    "relevant_documents": [
+      {
+        "document_id": "e2ddd84a-5111-491b-b61c-9e388c99b651",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q040",
+    "relevant_documents": [
+      {
+        "document_id": "e2fed761-19f4-4ad4-8cf0-10c5b23fd15d",
+        "relevance": 3
+      },
+      {
+        "document_id": "bf8e684b-4582-4286-b409-3ac26c6c2816",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q041",
+    "relevant_documents": [
+      {
+        "document_id": "67051a43-71c4-4205-b532-0b5d7eb58f9c",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q042",
+    "relevant_documents": [
+      {
+        "document_id": "a406d8bb-1112-4129-b923-6b2fb06a7570",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q043",
+    "relevant_documents": [
+      {
+        "document_id": "f6a0720b-625e-4859-bdd5-fbfb5f755e39",
+        "relevance": 3
+      },
+      {
+        "document_id": "ac662af7-597f-446e-b3dc-f7ef9b7642c3",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q044",
+    "relevant_documents": [
+      {
+        "document_id": "75a92988-c5f7-4110-9ca3-569d48c11fab",
+        "relevance": 3
+      },
+      {
+        "document_id": "ac662af7-597f-446e-b3dc-f7ef9b7642c3",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q045",
+    "relevant_documents": [
+      {
+        "document_id": "b77c84f1-4b37-4e66-9fab-37c6d3feaf0c",
+        "relevance": 3
+      },
+      {
+        "document_id": "ac662af7-597f-446e-b3dc-f7ef9b7642c3",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q046",
+    "relevant_documents": [
+      {
+        "document_id": "f64bfefc-defb-452a-b60b-322916355979",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q047",
+    "relevant_documents": [
+      {
+        "document_id": "6bccd486-cc1a-4797-9253-dedf633619d9",
+        "relevance": 3
+      },
+      {
+        "document_id": "47957f74-c603-4995-8880-a9a371bd828a",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q048",
+    "relevant_documents": [
+      {
+        "document_id": "f3b57caf-eec7-4636-8435-25f00bfc468d",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q049",
+    "relevant_documents": [
+      {
+        "document_id": "5cde476b-a172-4e1f-b890-c66147a8e2f7",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q050",
+    "relevant_documents": [
+      {
+        "document_id": "1e37d27b-719f-4831-940c-172658df39cd",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q051",
+    "relevant_documents": [
+      {
+        "document_id": "43d28146-5414-4f37-8485-e71c334a9915",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q052",
+    "relevant_documents": [
+      {
+        "document_id": "92e7f5c1-b643-45cd-9d1e-61afe0966a1a",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q053",
+    "relevant_documents": [
+      {
+        "document_id": "d2c2ce89-b0ef-46d0-907c-23683b9c45a2",
+        "relevance": 3
+      },
+      {
+        "document_id": "0c07ef07-c1b4-43e8-ab97-e6846e58a52f",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q054",
+    "relevant_documents": [
+      {
+        "document_id": "2845328f-5665-4e60-b35c-8a8633e35103",
+        "relevance": 3
+      },
+      {
+        "document_id": "bf8e684b-4582-4286-b409-3ac26c6c2816",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q055",
+    "relevant_documents": [
+      {
+        "document_id": "0d5f8496-fc42-46e7-b467-05625a788387",
+        "relevance": 3
+      },
+      {
+        "document_id": "00cede1b-622c-4df4-abde-cb1d412afcea",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q056",
+    "relevant_documents": [
+      {
+        "document_id": "e98f79de-188b-4206-9d71-e7d8295e5ead",
+        "relevance": 3
+      },
+      {
+        "document_id": "bf8e684b-4582-4286-b409-3ac26c6c2816",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q057",
+    "relevant_documents": [
+      {
+        "document_id": "4e1271fe-b912-4ef5-8bfb-31bd760ce863",
+        "relevance": 3
+      },
+      {
+        "document_id": "f4ed7539-ae5b-43c6-9b79-dcc9a91c097b",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q058",
+    "relevant_documents": [
+      {
+        "document_id": "a0f1a162-4b88-4263-9f26-2453c318c811",
+        "relevance": 3
+      },
+      {
+        "document_id": "00cede1b-622c-4df4-abde-cb1d412afcea",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q059",
+    "relevant_documents": [
+      {
+        "document_id": "38c230e9-abdd-45ed-8b00-7c7b39d86543",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q060",
+    "relevant_documents": [
+      {
+        "document_id": "095baa70-131a-4830-aeec-5d881a72507b",
+        "relevance": 3
+      },
+      {
+        "document_id": "00cede1b-622c-4df4-abde-cb1d412afcea",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q061",
+    "relevant_documents": [
+      {
+        "document_id": "42c22479-7ef7-44f5-8c6a-42a2806fa3f2",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q062",
+    "relevant_documents": [
+      {
+        "document_id": "1f7902bd-b590-48ef-8bf9-2d8055bdbac8",
+        "relevance": 3
+      },
+      {
+        "document_id": "bf8e684b-4582-4286-b409-3ac26c6c2816",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q063",
+    "relevant_documents": [
+      {
+        "document_id": "54d090a5-9002-40d8-919e-37148518dbca",
+        "relevance": 3
+      },
+      {
+        "document_id": "00cede1b-622c-4df4-abde-cb1d412afcea",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q064",
+    "relevant_documents": [
+      {
+        "document_id": "1b088030-7c63-48fc-9e47-f00e4ae01e6d",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q065",
+    "relevant_documents": [
+      {
+        "document_id": "d35f53b5-78d2-4366-b6f4-bef5498a3492",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q066",
+    "relevant_documents": [
+      {
+        "document_id": "58838301-adfb-43b9-bf68-c7e821537b23",
+        "relevance": 3
+      },
+      {
+        "document_id": "00cede1b-622c-4df4-abde-cb1d412afcea",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q067",
+    "relevant_documents": [
+      {
+        "document_id": "62b24864-ef87-46bb-9008-08ad4556542f",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q068",
+    "relevant_documents": [
+      {
+        "document_id": "15765563-1214-4cca-8d81-ccf66b0a306e",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q069",
+    "relevant_documents": [
+      {
+        "document_id": "c93006fc-4bb9-4455-9882-dd3f8463e174",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q070",
+    "relevant_documents": [
+      {
+        "document_id": "ce35c5b1-3443-4567-a01a-48a0e9c44c7b",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q071",
+    "relevant_documents": [
+      {
+        "document_id": "d3dc38fd-9232-44df-9a7f-b91faa632936",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q072",
+    "relevant_documents": [
+      {
+        "document_id": "aee64ded-3c67-40aa-b314-ba764e51494b",
+        "relevance": 3
+      },
+      {
+        "document_id": "bf8e684b-4582-4286-b409-3ac26c6c2816",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q073",
+    "relevant_documents": [
+      {
+        "document_id": "4b8a3237-b208-4ce7-8ba0-9e42452bb7ab",
+        "relevance": 3
+      },
+      {
+        "document_id": "ac662af7-597f-446e-b3dc-f7ef9b7642c3",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q074",
+    "relevant_documents": [
+      {
+        "document_id": "24923eee-66c9-48b6-b665-28d20ef11e26",
+        "relevance": 3
+      },
+      {
+        "document_id": "00cede1b-622c-4df4-abde-cb1d412afcea",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q075",
+    "relevant_documents": [
+      {
+        "document_id": "d115d569-dfde-4302-9ec3-fee5b1d82fec",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q076",
+    "relevant_documents": [
+      {
+        "document_id": "8478e982-cb73-463a-aa97-d7601d86c445",
+        "relevance": 3
+      },
+      {
+        "document_id": "d8b10206-274b-4262-8e8c-397c93ab7f06",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q077",
+    "relevant_documents": [
+      {
+        "document_id": "66dbd56e-0fcf-4e99-8bb6-5c7eb1f66a4c",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q078",
+    "relevant_documents": [
+      {
+        "document_id": "9c73edfc-6aaa-4d63-ae93-d24a81385ba0",
+        "relevance": 3
+      },
+      {
+        "document_id": "d8b10206-274b-4262-8e8c-397c93ab7f06",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q079",
+    "relevant_documents": [
+      {
+        "document_id": "60a90dc4-a995-4fcd-bb88-6c1ac192dbc8",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q080",
+    "relevant_documents": [
+      {
+        "document_id": "ee827680-60c9-42f7-9d49-82831123248a",
+        "relevance": 3
+      },
+      {
+        "document_id": "ac662af7-597f-446e-b3dc-f7ef9b7642c3",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q081",
+    "relevant_documents": [
+      {
+        "document_id": "62a37bc5-d15e-4b90-a71e-3203fe5502b6",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q082",
+    "relevant_documents": [
+      {
+        "document_id": "99541c63-36a1-4806-bb3b-e787017b3ca2",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q083",
+    "relevant_documents": [
+      {
+        "document_id": "55c80679-44cf-44e5-8788-913dbcc41dd6",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q084",
+    "relevant_documents": [
+      {
+        "document_id": "8ba713fd-df37-4250-b45b-682242b92c17",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q085",
+    "relevant_documents": [
+      {
+        "document_id": "7e6a7b96-938f-4d2a-8f12-38829b1c2122",
+        "relevance": 3
+      },
+      {
+        "document_id": "00cede1b-622c-4df4-abde-cb1d412afcea",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q086",
+    "relevant_documents": [
+      {
+        "document_id": "30ae0267-81cc-4fde-b21f-b5dfd40721dc",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q087",
+    "relevant_documents": [
+      {
+        "document_id": "a6c8b76c-dcee-47be-98af-d5820611dfcc",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q088",
+    "relevant_documents": [
+      {
+        "document_id": "9df52cde-d505-4c5e-bba3-9b5211ec9984",
+        "relevance": 3
+      },
+      {
+        "document_id": "bf8e684b-4582-4286-b409-3ac26c6c2816",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q089",
+    "relevant_documents": [
+      {
+        "document_id": "06ac29c9-5e11-4906-b10a-82957fac907c",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q090",
+    "relevant_documents": [
+      {
+        "document_id": "5f769dbd-ec51-4400-99bb-4f480e6479e9",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q091",
+    "relevant_documents": [
+      {
+        "document_id": "b8fbb870-4ea9-4f31-a898-6b5ea07fd3db",
+        "relevance": 3
+      },
+      {
+        "document_id": "47957f74-c603-4995-8880-a9a371bd828a",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q092",
+    "relevant_documents": [
+      {
+        "document_id": "40a8d85c-f6e0-4b1e-8dae-5c45a1428c30",
+        "relevance": 3
+      },
+      {
+        "document_id": "47957f74-c603-4995-8880-a9a371bd828a",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q093",
+    "relevant_documents": [
+      {
+        "document_id": "090d1057-70f2-4323-9086-34e72b9444e6",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q094",
+    "relevant_documents": [
+      {
+        "document_id": "1586014d-d082-452d-a295-707e226334b4",
+        "relevance": 3
+      },
+      {
+        "document_id": "5cde476b-a172-4e1f-b890-c66147a8e2f7",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q095",
+    "relevant_documents": [
+      {
+        "document_id": "6e882d0d-f41f-4ef7-9bb7-97591c6ef36f",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q096",
+    "relevant_documents": [
+      {
+        "document_id": "d1dada91-00c5-4040-8f57-3d3548811607",
+        "relevance": 3
+      },
+      {
+        "document_id": "bf8e684b-4582-4286-b409-3ac26c6c2816",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q097",
+    "relevant_documents": [
+      {
+        "document_id": "5efd3f8e-a6a7-418f-baba-1f8614141160",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q098",
+    "relevant_documents": [
+      {
+        "document_id": "0262b2ab-992a-4835-a08f-c3bc0b9481f0",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q099",
+    "relevant_documents": [
+      {
+        "document_id": "7f8641e4-5f56-4a93-ad42-72c5e4e3055e",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q100",
+    "relevant_documents": [
+      {
+        "document_id": "2ae79fb7-8c17-4749-a114-9a3ab89cd44b",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q101",
+    "relevant_documents": [
+      {
+        "document_id": "19ce6ed3-3330-435c-87ef-f7e4a7863b5d",
+        "relevance": 3
+      },
+      {
+        "document_id": "bf8e684b-4582-4286-b409-3ac26c6c2816",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q102",
+    "relevant_documents": [
+      {
+        "document_id": "f0ecac6c-c9a6-46e4-86d1-36aafa91c1b7",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q103",
+    "relevant_documents": [
+      {
+        "document_id": "7e789797-6ab7-4c13-be5e-73b404f69c01",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q104",
+    "relevant_documents": [
+      {
+        "document_id": "980cff6c-0489-4751-8284-da893cf74b93",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q105",
+    "relevant_documents": [
+      {
+        "document_id": "4245b661-910e-4396-9194-bfd8c3791f93",
+        "relevance": 3
+      },
+      {
+        "document_id": "bf8e684b-4582-4286-b409-3ac26c6c2816",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q106",
+    "relevant_documents": [
+      {
+        "document_id": "8df64c99-4b4c-4585-9bcb-5bffd4ec1e35",
+        "relevance": 3
+      },
+      {
+        "document_id": "bf8e684b-4582-4286-b409-3ac26c6c2816",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q107",
+    "relevant_documents": [
+      {
+        "document_id": "476794d3-e70c-4139-9344-be39be35cb1b",
+        "relevance": 3
+      },
+      {
+        "document_id": "47957f74-c603-4995-8880-a9a371bd828a",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q108",
+    "relevant_documents": [
+      {
+        "document_id": "e1af8274-98af-45b0-b28b-2a88613cff49",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q109",
+    "relevant_documents": [
+      {
+        "document_id": "863878dd-9cf2-40ce-9b93-2a3972749ac8",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q110",
+    "relevant_documents": [
+      {
+        "document_id": "6a616f7f-f500-488b-80e4-b7fbe6c5a848",
+        "relevance": 3
+      },
+      {
+        "document_id": "00cede1b-622c-4df4-abde-cb1d412afcea",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q111",
+    "relevant_documents": [
+      {
+        "document_id": "7a2f4626-9c25-41b6-b25c-03ea3ade2c15",
+        "relevance": 3
+      },
+      {
+        "document_id": "f4ed7539-ae5b-43c6-9b79-dcc9a91c097b",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q112",
+    "relevant_documents": [
+      {
+        "document_id": "88499319-eecf-47d7-bc80-bd7bdbd31b64",
+        "relevance": 3
+      },
+      {
+        "document_id": "eb94443e-a37d-4d99-9fcd-216b4239ea54",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q113",
+    "relevant_documents": [
+      {
+        "document_id": "03518e46-1aa3-4d97-be98-2f675a74b71f",
+        "relevance": 3
+      },
+      {
+        "document_id": "00cede1b-622c-4df4-abde-cb1d412afcea",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q114",
+    "relevant_documents": [
+      {
+        "document_id": "bff0b703-77b2-4e52-8c4a-c56901e848df",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q115",
+    "relevant_documents": [
+      {
+        "document_id": "a2a2c7c8-253b-40ec-a0cc-30ee8cc63046",
+        "relevance": 3
+      },
+      {
+        "document_id": "00cede1b-622c-4df4-abde-cb1d412afcea",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q116",
+    "relevant_documents": [
+      {
+        "document_id": "e71af7b0-3730-4f0b-9ee4-0e625432c60f",
+        "relevance": 3
+      },
+      {
+        "document_id": "00cede1b-622c-4df4-abde-cb1d412afcea",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q117",
+    "relevant_documents": [
+      {
+        "document_id": "4c7c0b93-4917-4816-a82c-d711ea14e9cc",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q118",
+    "relevant_documents": [
+      {
+        "document_id": "9327629b-84e6-4fd5-b300-928e28b0eedb",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q119",
+    "relevant_documents": [
+      {
+        "document_id": "d5a14ea2-3868-43ed-88ac-0df79893a2ef",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q120",
+    "relevant_documents": [
+      {
+        "document_id": "f808543c-6515-4c32-9f1c-0c7211259189",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q121",
+    "relevant_documents": [
+      {
+        "document_id": "00fee545-4806-455b-8c99-26378674fa11",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q122",
+    "relevant_documents": [
+      {
+        "document_id": "b384282c-ce20-418b-b189-9aae122a6a4c",
+        "relevance": 3
+      },
+      {
+        "document_id": "47957f74-c603-4995-8880-a9a371bd828a",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q123",
+    "relevant_documents": [
+      {
+        "document_id": "c5f61ac2-33b4-40a2-b9fc-2d91593a3242",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q124",
+    "relevant_documents": [
+      {
+        "document_id": "57741c96-fe7b-4999-af0c-038bec4d8401",
+        "relevance": 3
+      },
+      {
+        "document_id": "ac662af7-597f-446e-b3dc-f7ef9b7642c3",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q125",
+    "relevant_documents": [
+      {
+        "document_id": "25b5dba4-a071-4350-87f1-cdce38324fe9",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q126",
+    "relevant_documents": [
+      {
+        "document_id": "90519b47-e195-4123-97f6-49fe961fa2b0",
+        "relevance": 3
+      },
+      {
+        "document_id": "bf8e684b-4582-4286-b409-3ac26c6c2816",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q127",
+    "relevant_documents": [
+      {
+        "document_id": "d34358e1-dac4-4636-bb11-ab619bf95c8a",
+        "relevance": 3
+      },
+      {
+        "document_id": "47957f74-c603-4995-8880-a9a371bd828a",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q128",
+    "relevant_documents": [
+      {
+        "document_id": "6e3a2f21-dd78-4b95-a740-05a5c821a283",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q129",
+    "relevant_documents": [
+      {
+        "document_id": "fd0c7fd6-b4fb-442a-822d-596fbfd24d04",
+        "relevance": 3
+      },
+      {
+        "document_id": "d8b10206-274b-4262-8e8c-397c93ab7f06",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q130",
+    "relevant_documents": [
+      {
+        "document_id": "958057ff-4fb0-42ad-8920-a84bf4dfc8c8",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q131",
+    "relevant_documents": [
+      {
+        "document_id": "47660af1-8c4b-4d9a-945a-81449e082f81",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q132",
+    "relevant_documents": [
+      {
+        "document_id": "43e105f1-e0e8-4403-a092-fa7222da69a2",
+        "relevance": 3
+      },
+      {
+        "document_id": "ac662af7-597f-446e-b3dc-f7ef9b7642c3",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q133",
+    "relevant_documents": [
+      {
+        "document_id": "7b9e7097-3d9c-472f-9a55-34f4e009cde8",
+        "relevance": 3
+      },
+      {
+        "document_id": "bf8e684b-4582-4286-b409-3ac26c6c2816",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q134",
+    "relevant_documents": [
+      {
+        "document_id": "3339f0b8-874e-42f2-9a0c-d8b90f97311f",
+        "relevance": 3
+      },
+      {
+        "document_id": "ac662af7-597f-446e-b3dc-f7ef9b7642c3",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q135",
+    "relevant_documents": [
+      {
+        "document_id": "e54dbaa8-7f4c-4eac-b20e-3657b069994b",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q136",
+    "relevant_documents": [
+      {
+        "document_id": "e7634dad-81fa-47c9-b810-abd37af248ce",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q137",
+    "relevant_documents": [
+      {
+        "document_id": "9160f791-c88b-4c54-aec6-eee6fdc75367",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q138",
+    "relevant_documents": [
+      {
+        "document_id": "d2a3f737-26e3-4ccd-8c97-638d4b9da9a8",
+        "relevance": 3
+      },
+      {
+        "document_id": "d8b10206-274b-4262-8e8c-397c93ab7f06",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q139",
+    "relevant_documents": [
+      {
+        "document_id": "606471e9-aec4-4ed0-8e37-a0c3ec4d0495",
+        "relevance": 3
+      },
+      {
+        "document_id": "ac662af7-597f-446e-b3dc-f7ef9b7642c3",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q140",
+    "relevant_documents": [
+      {
+        "document_id": "190d11c9-b7eb-4047-a8ee-37989637c327",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q141",
+    "relevant_documents": [
+      {
+        "document_id": "cb297eaa-6225-42ee-b152-0a2c99675c02",
+        "relevance": 3
+      },
+      {
+        "document_id": "00cede1b-622c-4df4-abde-cb1d412afcea",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q142",
+    "relevant_documents": [
+      {
+        "document_id": "17dc9460-3c72-4760-a00e-35d9e5ba187a",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q143",
+    "relevant_documents": [
+      {
+        "document_id": "ea4306a9-c844-4695-846f-f16ef1e0a151",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q144",
+    "relevant_documents": [
+      {
+        "document_id": "701feb68-843b-4f71-9e62-cb1431c8cb6b",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q145",
+    "relevant_documents": [
+      {
+        "document_id": "85c29882-3504-4a03-b551-ea166ea5536c",
+        "relevance": 3
+      },
+      {
+        "document_id": "bf8e684b-4582-4286-b409-3ac26c6c2816",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q146",
+    "relevant_documents": [
+      {
+        "document_id": "77421657-95f0-4304-8d00-a36f6f78c4a2",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q147",
+    "relevant_documents": [
+      {
+        "document_id": "8f28e2ae-c6b9-455a-9172-501ba21f39e3",
+        "relevance": 3
+      },
+      {
+        "document_id": "00cede1b-622c-4df4-abde-cb1d412afcea",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q148",
+    "relevant_documents": [
+      {
+        "document_id": "873fe62d-cc17-4f7c-bc79-7fdb8e78fd30",
+        "relevance": 3
+      },
+      {
+        "document_id": "1c9a64ee-c887-4086-a004-ee9eeba1b2ca",
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": "q149",
+    "relevant_documents": [
+      {
+        "document_id": "895d0aee-0838-4339-9147-02f6e238e838",
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": "q150",
+    "relevant_documents": [
+      {
+        "document_id": "d8557f87-e7d8-4929-988f-339cfdd2892e",
+        "relevance": 3
+      }
+    ]
+  }
+]

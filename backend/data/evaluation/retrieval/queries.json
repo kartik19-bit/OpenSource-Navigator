@@ -1,0 +1,1202 @@
+[
+  {
+    "query_id": "q001",
+    "query": "What changes or compatibility information are described in the spring-framework release '5.0 RC3 Release'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-framework",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q002",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the compose issue titled 'Restore build concurrency limit now that bake supports it'?",
+    "category": "troubleshooting",
+    "technology": "docker/compose",
+    "source_type": "GITHUB_ISSUE",
+    "split": "development"
+  },
+  {
+    "query_id": "q003",
+    "query": "What changes or compatibility information are described in the redis release '8.2.7'?",
+    "category": "version_change",
+    "technology": "redis/redis",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q004",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the spring-data-jpa issue titled '[Bug] Question mark in SQL comment erroneously detected as parameter bind marker'?",
+    "category": "troubleshooting",
+    "technology": "spring-projects/spring-data-jpa",
+    "source_type": "GITHUB_ISSUE",
+    "split": "development"
+  },
+  {
+    "query_id": "q005",
+    "query": "What changes or compatibility information are described in the spring-boot release 'v2.7.6'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q006",
+    "query": "What implementation change or bug fix does the redis pull request titled 'Update RedisTimeSeries to version 8.11.90' introduce?",
+    "category": "implementation_change",
+    "technology": "redis/redis",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q007",
+    "query": "What changes or compatibility information are described in the spring-data-jpa release '2.6.4'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-data-jpa",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q008",
+    "query": "What changes or compatibility information are described in the spring-boot release 'v2.2.1.RELEASE'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q009",
+    "query": "According to the official documentation documentation, how does Spring Security :: Spring Boot work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q010",
+    "query": "What changes or compatibility information are described in the spring-security release '5.3.0.RELEASE'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-security",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q011",
+    "query": "What implementation change or bug fix does the kafka pull request titled 'MINOR: Use diamond operator in StagedMergeIterator tests' introduce?",
+    "category": "implementation_change",
+    "technology": "apache/kafka",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q012",
+    "query": "What implementation change or bug fix does the spring-boot pull request titled 'Custom layers in the Gradle plugin include excluded content instead of excluding it' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q013",
+    "query": "What changes or compatibility information are described in the spring-boot release 'v1.4.4.RELEASE'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q014",
+    "query": "What changes or compatibility information are described in the compose release 'v5.0.0-rc.2'?",
+    "category": "version_change",
+    "technology": "docker/compose",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q015",
+    "query": "What implementation change or bug fix does the redis pull request titled 'Redis 8.4.8' introduce?",
+    "category": "implementation_change",
+    "technology": "redis/redis",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q016",
+    "query": "What implementation change or bug fix does the spring-security pull request titled 'Add XML guidance to authorizeRequests warning' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-security",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q017",
+    "query": "What changes or compatibility information are described in the spring-boot release 'v3.3.0-RC1'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q018",
+    "query": "According to the official documentation documentation, how does SQL Databases :: Spring Boot work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q019",
+    "query": "What implementation change or bug fix does the spring-framework pull request titled 'Expose matched PathPattern as MVC request attribute' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-framework",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q020",
+    "query": "What changes or compatibility information are described in the spring-boot release 'v3.5.0-M1'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q021",
+    "query": "According to the official documentation documentation, how does The IoC Container :: Spring Framework work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q022",
+    "query": "What changes or compatibility information are described in the redis release '8.12 RC1'?",
+    "category": "version_change",
+    "technology": "redis/redis",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q023",
+    "query": "According to the official documentation documentation, how does Graceful Shutdown :: Spring Boot work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q024",
+    "query": "What implementation change or bug fix does the hibernate-orm pull request titled 'Bump the build-dependencies group with 6 updates' introduce?",
+    "category": "implementation_change",
+    "technology": "hibernate/hibernate-orm",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q025",
+    "query": "What changes or compatibility information are described in the spring-boot release 'v1.3.8.RELEASE'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q026",
+    "query": "According to the official documentation documentation, how does Observability :: Spring Boot work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q027",
+    "query": "What changes or compatibility information are described in the spring-boot release 'v2.6.0-RC1'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q028",
+    "query": "What implementation change or bug fix does the hibernate-orm pull request titled 'Bump gradle-wrapper from 9.7.1 to 9.8.1' introduce?",
+    "category": "implementation_change",
+    "technology": "hibernate/hibernate-orm",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q029",
+    "query": "What changes or compatibility information are described in the compose release '1.13.0-rc1'?",
+    "category": "version_change",
+    "technology": "docker/compose",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q030",
+    "query": "According to the official documentation documentation, how does Cross Site Request Forgery (CSRF) :: Spring Security work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q031",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the redis issue titled '[BUG] Bloom: explicit EXPANSION cannot override a zero configured default'?",
+    "category": "troubleshooting",
+    "technology": "redis/redis",
+    "source_type": "GITHUB_ISSUE",
+    "split": "development"
+  },
+  {
+    "query_id": "q032",
+    "query": "What implementation change or bug fix does the compose pull request titled 'feat(tracing): surface otel shutdown errors via --debug' introduce?",
+    "category": "implementation_change",
+    "technology": "docker/compose",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q033",
+    "query": "According to the official documentation documentation, how does Creating Your Own Auto-configuration :: Spring Boot work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q034",
+    "query": "According to the official documentation documentation, how does Mapping Requests :: Spring Framework work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q035",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the spring-framework issue titled 'Upgrade to Micrometer 1.16.9'?",
+    "category": "troubleshooting",
+    "technology": "spring-projects/spring-framework",
+    "source_type": "GITHUB_ISSUE",
+    "split": "development"
+  },
+  {
+    "query_id": "q036",
+    "query": "What implementation change or bug fix does the spring-security pull request titled 'Fix AssertJ assertions that never assert' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-security",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q037",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the redis issue titled '[NEW] Reusable point-in-time read views for multi-command queries'?",
+    "category": "troubleshooting",
+    "technology": "redis/redis",
+    "source_type": "GITHUB_ISSUE",
+    "split": "development"
+  },
+  {
+    "query_id": "q038",
+    "query": "According to the official documentation documentation, how does Web :: Spring Boot work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q039",
+    "query": "According to the official documentation documentation, how does Spring HATEOAS :: Spring Boot work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q040",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the spring-data-jpa issue titled 'Upgrade to Hibernate 7.4.14.Final'?",
+    "category": "troubleshooting",
+    "technology": "spring-projects/spring-data-jpa",
+    "source_type": "GITHUB_ISSUE",
+    "split": "development"
+  },
+  {
+    "query_id": "q041",
+    "query": "What changes or compatibility information are described in the spring-framework release 'v5.1.5.RELEASE'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-framework",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q042",
+    "query": "What changes or compatibility information are described in the spring-boot release 'v3.3.11'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q043",
+    "query": "What implementation change or bug fix does the kafka pull request titled 'MINOR: Remove unused private methods in TaskManager' introduce?",
+    "category": "implementation_change",
+    "technology": "apache/kafka",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q044",
+    "query": "What implementation change or bug fix does the kafka pull request titled 'KAFKA-21292: Update docs of MockConsumer to use RebalanceListener' introduce?",
+    "category": "implementation_change",
+    "technology": "apache/kafka",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q045",
+    "query": "What implementation change or bug fix does the kafka pull request titled 'KAFKA-21462: Exclude empty partitions of unavailable brokers from adaptive partitioning' introduce?",
+    "category": "implementation_change",
+    "technology": "apache/kafka",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q046",
+    "query": "What implementation change or bug fix does the compose pull request titled 'test(e2e): reproduce --project-directory ignored on an oci:// project (#14224)' introduce?",
+    "category": "implementation_change",
+    "technology": "docker/compose",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q047",
+    "query": "What implementation change or bug fix does the redis pull request titled 'MOD-18223: Reject DEBUG RELOAD from loading a stale background snapshot' introduce?",
+    "category": "implementation_change",
+    "technology": "redis/redis",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q048",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the spring-boot issue titled 'Upgrade to ActiveMQ 6.3.3'?",
+    "category": "troubleshooting",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_ISSUE",
+    "split": "development"
+  },
+  {
+    "query_id": "q049",
+    "query": "According to the official documentation documentation, how does Transaction Management :: Spring Framework work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q050",
+    "query": "What implementation change or bug fix does the spring-boot pull request titled 'Bump Homebrew/actions/setup-homebrew from 7657c9512f50e1c35b640971116425935bab3eea to 18fcb8e3e06b4247c676c506750dc95ea7226479' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q051",
+    "query": "What changes or compatibility information are described in the compose release '1.29.0'?",
+    "category": "version_change",
+    "technology": "docker/compose",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q052",
+    "query": "According to the official documentation documentation, how does Kotlin Support :: Spring Boot work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q053",
+    "query": "According to the official documentation documentation, how does Reactive Web Applications :: Spring Boot work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q054",
+    "query": "What changes or compatibility information are described in the spring-data-jpa release '2.6.0-M3'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-data-jpa",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q055",
+    "query": "What implementation change or bug fix does the spring-security pull request titled 'Bump com.unboundid:unboundid-ldapsdk from 7.0.5 to 7.0.6' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-security",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q056",
+    "query": "What implementation change or bug fix does the spring-data-jpa pull request titled 'Upgrade to MySQL 8.2.0' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-data-jpa",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q057",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the spring-data-jpa issue titled 'Consider EntityGraph argument for query methods'?",
+    "category": "troubleshooting",
+    "technology": "spring-projects/spring-data-jpa",
+    "source_type": "GITHUB_ISSUE",
+    "split": "development"
+  },
+  {
+    "query_id": "q058",
+    "query": "What changes or compatibility information are described in the spring-security release '4.2.19.RELEASE'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-security",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q059",
+    "query": "What changes or compatibility information are described in the spring-framework release 'v5.3.21'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-framework",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q060",
+    "query": "What implementation change or bug fix does the compose pull request titled 'chore(deps): bump github.com/containerd/containerd/v2 v2.4.2 (security)' introduce?",
+    "category": "implementation_change",
+    "technology": "docker/compose",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q061",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the spring-boot issue titled 'Upgrade to Jetty 12.1.15'?",
+    "category": "troubleshooting",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_ISSUE",
+    "split": "development"
+  },
+  {
+    "query_id": "q062",
+    "query": "What implementation change or bug fix does the hibernate-orm pull request titled 'Fix possible race condition in PostgreSQL docker-compose healthchecks' introduce?",
+    "category": "implementation_change",
+    "technology": "hibernate/hibernate-orm",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q063",
+    "query": "What changes or compatibility information are described in the spring-security release '6.3.9'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-security",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q064",
+    "query": "According to the official documentation documentation, how does Exceptions :: Spring Framework work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q065",
+    "query": "According to the official documentation documentation, how does Validation :: Spring Boot work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q066",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the spring-security issue titled 'Update Spring Security Project Plugin to 1.0.21'?",
+    "category": "troubleshooting",
+    "technology": "spring-projects/spring-security",
+    "source_type": "GITHUB_ISSUE",
+    "split": "development"
+  },
+  {
+    "query_id": "q067",
+    "query": "What implementation change or bug fix does the spring-framework pull request titled 'Upgrade to HtmlUnit 5' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-framework",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q068",
+    "query": "What implementation change or bug fix does the hibernate-orm pull request titled 'HHH-21043 XML-mapped lifecycle callbacks pre-merge, pre/post-insert, pre/post-upsert and pre/post-delete are ignored' introduce?",
+    "category": "implementation_change",
+    "technology": "hibernate/hibernate-orm",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q069",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the compose issue titled 'Support OSC 7501 progress'?",
+    "category": "troubleshooting",
+    "technology": "docker/compose",
+    "source_type": "GITHUB_ISSUE",
+    "split": "development"
+  },
+  {
+    "query_id": "q070",
+    "query": "What implementation change or bug fix does the spring-boot pull request titled 'Remove unnecessary `@SuppressWarnings(\"removal\")`' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q071",
+    "query": "What changes or compatibility information are described in the spring-boot release 'v3.2.4'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q072",
+    "query": "What changes or compatibility information are described in the spring-data-jpa release '2.7.7'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-data-jpa",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q073",
+    "query": "What implementation change or bug fix does the kafka pull request titled 'KAFKA-20734: Return Node.noNode() for partitions with offline leaders in getPartitionLeaderEndpoint' introduce?",
+    "category": "implementation_change",
+    "technology": "apache/kafka",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q074",
+    "query": "According to the official documentation documentation, how does Authentication :: Spring Security work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q075",
+    "query": "What changes or compatibility information are described in the hibernate-orm release 'Release 7.4.10'?",
+    "category": "version_change",
+    "technology": "hibernate/hibernate-orm",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q076",
+    "query": "What implementation change or bug fix does the spring-boot pull request titled 'Add @ControllerAdvice support to RSocket messaging auto-configuration' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q077",
+    "query": "What implementation change or bug fix does the spring-boot pull request titled 'fix: avoid resource leak' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q078",
+    "query": "According to the official documentation documentation, how does Auto-configuration :: Spring Boot work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q079",
+    "query": "What changes or compatibility information are described in the hibernate-orm release 'Hibernate ORM 7.0.0.Beta2'?",
+    "category": "version_change",
+    "technology": "hibernate/hibernate-orm",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q080",
+    "query": "What implementation change or bug fix does the kafka pull request titled 'KAFKA-17103: Resolved MockClient tight loops when no metadata is present in KafkaProducerTest' introduce?",
+    "category": "implementation_change",
+    "technology": "apache/kafka",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q081",
+    "query": "What implementation change or bug fix does the spring-boot pull request titled 'Polish' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q082",
+    "query": "According to the official documentation documentation, how does Spring Integration :: Spring Boot work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q083",
+    "query": "What changes or compatibility information are described in the spring-framework release 'v6.1.6'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-framework",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q084",
+    "query": "What changes or compatibility information are described in the spring-boot release 'v1.5.13.RELEASE'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q085",
+    "query": "What implementation change or bug fix does the spring-security pull request titled 'Fix race condition in HeaderWriterFilter when using asynchronous processing' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-security",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q086",
+    "query": "According to the official documentation documentation, how does Functional Endpoints :: Spring Framework work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q087",
+    "query": "According to the official documentation documentation, how does Production-ready Features :: Spring Boot work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q088",
+    "query": "What changes or compatibility information are described in the spring-data-jpa release '2.4.0'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-data-jpa",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q089",
+    "query": "According to the official documentation documentation, how does Calling REST Services :: Spring Boot work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q090",
+    "query": "What implementation change or bug fix does the spring-framework pull request titled 'Avoid Kotlin reflection for regular functions' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-framework",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q091",
+    "query": "What changes or compatibility information are described in the redis release '7.2.7'?",
+    "category": "version_change",
+    "technology": "redis/redis",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q092",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the spring-boot issue titled 'ClearCachesApplicationListener does not find inherited clearCache() methods'?",
+    "category": "troubleshooting",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_ISSUE",
+    "split": "development"
+  },
+  {
+    "query_id": "q093",
+    "query": "What implementation change or bug fix does the compose pull request titled 'api: DownOptions.Images becomes a typed ImagePruneMode, validated upfront' introduce?",
+    "category": "implementation_change",
+    "technology": "docker/compose",
+    "source_type": "GITHUB_PR",
+    "split": "development"
+  },
+  {
+    "query_id": "q094",
+    "query": "According to the official documentation documentation, how does Distributed Transactions With JTA :: Spring Boot work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q095",
+    "query": "According to the official documentation documentation, how does SSL :: Spring Boot work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q096",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the spring-data-jpa issue titled 'Upgrade to Hibernate 7.2.10.Final'?",
+    "category": "troubleshooting",
+    "technology": "spring-projects/spring-data-jpa",
+    "source_type": "GITHUB_ISSUE",
+    "split": "development"
+  },
+  {
+    "query_id": "q097",
+    "query": "According to the official documentation documentation, how does Spring Web MVC :: Spring Framework work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q098",
+    "query": "According to the official documentation documentation, how does Cloud Native Buildpacks :: Spring Boot work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "development"
+  },
+  {
+    "query_id": "q099",
+    "query": "What changes or compatibility information are described in the spring-boot release 'v2.3.6.RELEASE'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_RELEASE",
+    "split": "development"
+  },
+  {
+    "query_id": "q100",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the compose issue titled '[BUG] docker compose run with `pull_policy: always` has a ruined progress bar'?",
+    "category": "troubleshooting",
+    "technology": "docker/compose",
+    "source_type": "GITHUB_ISSUE",
+    "split": "development"
+  },
+  {
+    "query_id": "q101",
+    "query": "What changes or compatibility information are described in the spring-data-jpa release '2.5.0'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-data-jpa",
+    "source_type": "GITHUB_RELEASE",
+    "split": "test"
+  },
+  {
+    "query_id": "q102",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the spring-framework issue titled 'Upgrade to AspectJ 1.9.27 for Java 27 support'?",
+    "category": "troubleshooting",
+    "technology": "spring-projects/spring-framework",
+    "source_type": "GITHUB_ISSUE",
+    "split": "test"
+  },
+  {
+    "query_id": "q103",
+    "query": "What implementation change or bug fix does the spring-framework pull request titled 'Fix `@Lazy` self-injection with CGLIB AOP proxy in AOT mode' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-framework",
+    "source_type": "GITHUB_PR",
+    "split": "test"
+  },
+  {
+    "query_id": "q104",
+    "query": "According to the official documentation documentation, how does gRPC :: Spring Boot work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "test"
+  },
+  {
+    "query_id": "q105",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the spring-boot issue titled 'Remove spring-data-envers links since it's now part of spring-data-jpa'?",
+    "category": "troubleshooting",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_ISSUE",
+    "split": "test"
+  },
+  {
+    "query_id": "q106",
+    "query": "What implementation change or bug fix does the spring-data-jpa pull request titled 'Make identification variables and the `SELECT` clause in JPQL optional' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-data-jpa",
+    "source_type": "GITHUB_PR",
+    "split": "test"
+  },
+  {
+    "query_id": "q107",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the redis issue titled 'BITRANGEINTARRAY: consider a safe default cap when LIMIT is omitted (esp. with ZEROS)'?",
+    "category": "troubleshooting",
+    "technology": "redis/redis",
+    "source_type": "GITHUB_ISSUE",
+    "split": "test"
+  },
+  {
+    "query_id": "q108",
+    "query": "What changes or compatibility information are described in the spring-boot release 'v4.0.3'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_RELEASE",
+    "split": "test"
+  },
+  {
+    "query_id": "q109",
+    "query": "According to the official documentation documentation, how does Profiles :: Spring Boot work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "test"
+  },
+  {
+    "query_id": "q110",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the spring-security issue titled 'Update micrometer to 1.16.9'?",
+    "category": "troubleshooting",
+    "technology": "spring-projects/spring-security",
+    "source_type": "GITHUB_ISSUE",
+    "split": "test"
+  },
+  {
+    "query_id": "q111",
+    "query": "What implementation change or bug fix does the spring-data-jpa pull request titled 'Allow generic type parameter for QuerydslRepositorySupport' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-data-jpa",
+    "source_type": "GITHUB_PR",
+    "split": "test"
+  },
+  {
+    "query_id": "q112",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the spring-security issue titled 'Add native support for RFC 9207 (OAuth 2.0 Authorization Server Issuer Identification) in Authorization Server'?",
+    "category": "troubleshooting",
+    "technology": "spring-projects/spring-security",
+    "source_type": "GITHUB_ISSUE",
+    "split": "test"
+  },
+  {
+    "query_id": "q113",
+    "query": "What changes or compatibility information are described in the spring-security release '5.1.13.RELEASE'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-security",
+    "source_type": "GITHUB_RELEASE",
+    "split": "test"
+  },
+  {
+    "query_id": "q114",
+    "query": "What implementation change or bug fix does the spring-boot pull request titled 'Update Neo4j support to require Neo4j Java Driver 6.0.0' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_PR",
+    "split": "test"
+  },
+  {
+    "query_id": "q115",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the spring-security issue titled 'Update Spring Release Dependencies'?",
+    "category": "troubleshooting",
+    "technology": "spring-projects/spring-security",
+    "source_type": "GITHUB_ISSUE",
+    "split": "test"
+  },
+  {
+    "query_id": "q116",
+    "query": "What implementation change or bug fix does the spring-security pull request titled 'Bump antora from 3.2.1 to 3.2.2 in /docs' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-security",
+    "source_type": "GITHUB_PR",
+    "split": "test"
+  },
+  {
+    "query_id": "q117",
+    "query": "What changes or compatibility information are described in the compose release 'v2.19.0'?",
+    "category": "version_change",
+    "technology": "docker/compose",
+    "source_type": "GITHUB_RELEASE",
+    "split": "test"
+  },
+  {
+    "query_id": "q118",
+    "query": "According to the official documentation documentation, how does Auditing :: Spring Boot work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "test"
+  },
+  {
+    "query_id": "q119",
+    "query": "What changes or compatibility information are described in the spring-boot release 'v1.5.19.RELEASE'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_RELEASE",
+    "split": "test"
+  },
+  {
+    "query_id": "q120",
+    "query": "What implementation change or bug fix does the spring-framework pull request titled 'Guard against duplicate read completion callbacks' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-framework",
+    "source_type": "GITHUB_PR",
+    "split": "test"
+  },
+  {
+    "query_id": "q121",
+    "query": "What implementation change or bug fix does the hibernate-orm pull request titled 'HHH-20646 HHH-20225 Allow selecting the root entity of a derived table or CTE' introduce?",
+    "category": "implementation_change",
+    "technology": "hibernate/hibernate-orm",
+    "source_type": "GITHUB_PR",
+    "split": "test"
+  },
+  {
+    "query_id": "q122",
+    "query": "What changes or compatibility information are described in the redis release '8.6.8'?",
+    "category": "version_change",
+    "technology": "redis/redis",
+    "source_type": "GITHUB_RELEASE",
+    "split": "test"
+  },
+  {
+    "query_id": "q123",
+    "query": "What changes or compatibility information are described in the hibernate-orm release 'Release 7.2.0.CR3'?",
+    "category": "version_change",
+    "technology": "hibernate/hibernate-orm",
+    "source_type": "GITHUB_RELEASE",
+    "split": "test"
+  },
+  {
+    "query_id": "q124",
+    "query": "What implementation change or bug fix does the kafka pull request titled 'MINOR: Add missing @Override annotations in clients' introduce?",
+    "category": "implementation_change",
+    "technology": "apache/kafka",
+    "source_type": "GITHUB_PR",
+    "split": "test"
+  },
+  {
+    "query_id": "q125",
+    "query": "What implementation change or bug fix does the spring-boot pull request titled 'Treat invalid pattern as bad request in EnvironmentEndpoint' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_PR",
+    "split": "test"
+  },
+  {
+    "query_id": "q126",
+    "query": "What implementation change or bug fix does the spring-data-jpa pull request titled 'Add convenient method `JpaRepository::clear` as companion of `flush`' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-data-jpa",
+    "source_type": "GITHUB_PR",
+    "split": "test"
+  },
+  {
+    "query_id": "q127",
+    "query": "According to the official documentation documentation, how does AOT Cache :: Spring Boot work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "test"
+  },
+  {
+    "query_id": "q128",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the spring-framework issue titled 'ProtobufDecoder silently drops a truncated trailing message'?",
+    "category": "troubleshooting",
+    "technology": "spring-projects/spring-framework",
+    "source_type": "GITHUB_ISSUE",
+    "split": "test"
+  },
+  {
+    "query_id": "q129",
+    "query": "What implementation change or bug fix does the spring-boot pull request titled 'Use since attribute in configuration properties deprecation consistently' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_PR",
+    "split": "test"
+  },
+  {
+    "query_id": "q130",
+    "query": "What changes or compatibility information are described in the spring-boot release 'v2.1.8.RELEASE'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_RELEASE",
+    "split": "test"
+  },
+  {
+    "query_id": "q131",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the spring-framework issue titled 'Improve FieldError constructor Javadoc'?",
+    "category": "troubleshooting",
+    "technology": "spring-projects/spring-framework",
+    "source_type": "GITHUB_ISSUE",
+    "split": "test"
+  },
+  {
+    "query_id": "q132",
+    "query": "What implementation change or bug fix does the kafka pull request titled 'MINOR: Offset expiration metric counts records of other groups' introduce?",
+    "category": "implementation_change",
+    "technology": "apache/kafka",
+    "source_type": "GITHUB_PR",
+    "split": "test"
+  },
+  {
+    "query_id": "q133",
+    "query": "What implementation change or bug fix does the spring-data-jpa pull request titled 'Resolve is-prefixed Boolean property paths against the JPA metamodel' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-data-jpa",
+    "source_type": "GITHUB_PR",
+    "split": "test"
+  },
+  {
+    "query_id": "q134",
+    "query": "What implementation change or bug fix does the kafka pull request titled 'MINOR: Avoid double map lookups in GroupMetadataManager' introduce?",
+    "category": "implementation_change",
+    "technology": "apache/kafka",
+    "source_type": "GITHUB_PR",
+    "split": "test"
+  },
+  {
+    "query_id": "q135",
+    "query": "What changes or compatibility information are described in the compose release '1.29.1'?",
+    "category": "version_change",
+    "technology": "docker/compose",
+    "source_type": "GITHUB_RELEASE",
+    "split": "test"
+  },
+  {
+    "query_id": "q136",
+    "query": "What implementation change or bug fix does the spring-boot pull request titled 'Bump @antora/cli from 3.2.0-rc.3 to 3.2.0 in /antora' introduce?",
+    "category": "implementation_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_PR",
+    "split": "test"
+  },
+  {
+    "query_id": "q137",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the spring-framework issue titled 'Document the XXE threat model of SourceHttpMessageConverter'?",
+    "category": "troubleshooting",
+    "technology": "spring-projects/spring-framework",
+    "source_type": "GITHUB_ISSUE",
+    "split": "test"
+  },
+  {
+    "query_id": "q138",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the spring-boot issue titled 'Configuration processor does not handle known types when they are fully-qualified'?",
+    "category": "troubleshooting",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_ISSUE",
+    "split": "test"
+  },
+  {
+    "query_id": "q139",
+    "query": "What implementation change or bug fix does the kafka pull request titled 'Bound array and tagged-field allocation in generated message readers' introduce?",
+    "category": "implementation_change",
+    "technology": "apache/kafka",
+    "source_type": "GITHUB_PR",
+    "split": "test"
+  },
+  {
+    "query_id": "q140",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the compose issue titled '[BUG] `up` reports each network and volume twice, and plan errors under internal IDs (`service:web:1`, `network:front`)'?",
+    "category": "troubleshooting",
+    "technology": "docker/compose",
+    "source_type": "GITHUB_ISSUE",
+    "split": "test"
+  },
+  {
+    "query_id": "q141",
+    "query": "What changes or compatibility information are described in the spring-security release '5.0.17.RELEASE'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-security",
+    "source_type": "GITHUB_RELEASE",
+    "split": "test"
+  },
+  {
+    "query_id": "q142",
+    "query": "What changes or compatibility information are described in the spring-boot release 'v1.5.10.RELEASE'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-boot",
+    "source_type": "GITHUB_RELEASE",
+    "split": "test"
+  },
+  {
+    "query_id": "q143",
+    "query": "What changes or compatibility information are described in the hibernate-orm release 'Hibernate ORM 6.2.31.Final'?",
+    "category": "version_change",
+    "technology": "hibernate/hibernate-orm",
+    "source_type": "GITHUB_RELEASE",
+    "split": "test"
+  },
+  {
+    "query_id": "q144",
+    "query": "What implementation change or bug fix does the compose pull request titled 'build(deps): bump github.com/mattn/go-runewidth from 0.0.30 to 0.0.31' introduce?",
+    "category": "implementation_change",
+    "technology": "docker/compose",
+    "source_type": "GITHUB_PR",
+    "split": "test"
+  },
+  {
+    "query_id": "q145",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the spring-data-jpa issue titled 'Upgrade to Oracle JDBC Driver 23.26.4.0.0'?",
+    "category": "troubleshooting",
+    "technology": "spring-projects/spring-data-jpa",
+    "source_type": "GITHUB_ISSUE",
+    "split": "test"
+  },
+  {
+    "query_id": "q146",
+    "query": "According to the official documentation documentation, how does Additional Capabilities of the ApplicationContext :: Spring Framework work and what should a developer know about it?",
+    "category": "documentation_lookup",
+    "technology": "official-documentation",
+    "source_type": "DOCUMENTATION",
+    "split": "test"
+  },
+  {
+    "query_id": "q147",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the spring-security issue titled 'add jdcdaoimpl username to lowercase support'?",
+    "category": "troubleshooting",
+    "technology": "spring-projects/spring-security",
+    "source_type": "GITHUB_ISSUE",
+    "split": "test"
+  },
+  {
+    "query_id": "q148",
+    "query": "What changes or compatibility information are described in the spring-framework release '5.0.12 Release'?",
+    "category": "version_change",
+    "technology": "spring-projects/spring-framework",
+    "source_type": "GITHUB_RELEASE",
+    "split": "test"
+  },
+  {
+    "query_id": "q149",
+    "query": "What changes or compatibility information are described in the hibernate-orm release 'Hibernate ORM 6.4.5.Final'?",
+    "category": "version_change",
+    "technology": "hibernate/hibernate-orm",
+    "source_type": "GITHUB_RELEASE",
+    "split": "test"
+  },
+  {
+    "query_id": "q150",
+    "query": "What problem, unexpected behavior, or troubleshooting scenario is reported in the compose issue titled 'up --abort-on-container-exit hangs when a dependency exits before a dependent service starts'?",
+    "category": "troubleshooting",
+    "technology": "docker/compose",
+    "source_type": "GITHUB_ISSUE",
+    "split": "test"
+  }
+]

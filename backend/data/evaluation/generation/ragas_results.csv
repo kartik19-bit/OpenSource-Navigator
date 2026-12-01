@@ -1,0 +1,11 @@
+query_id,question,faithfulness,answer_relevancy,context_precision,context_recall
+q001,What changes or compatibility information are described in the spring-framework release '5.0 RC3 Release'?,1.0,0.0,1.0,1.0
+q002,"What problem, unexpected behavior, or troubleshooting scenario is reported in the compose issue titled 'Restore build concurrency limit now that bake supports it'?",1.0,0.8897,1.0,1.0
+q003,What changes or compatibility information are described in the redis release '8.2.7'?,0.9286,0.8717,1.0,1.0
+q004,"What problem, unexpected behavior, or troubleshooting scenario is reported in the spring-data-jpa issue titled '[Bug] Question mark in SQL comment erroneously detected as parameter bind marker'?",,0.8598,1.0,1.0
+q005,What changes or compatibility information are described in the spring-boot release 'v2.7.6'?,1.0,0.0,1.0,0.1667
+q006,What implementation change or bug fix does the redis pull request titled 'Update RedisTimeSeries to version 8.11.90' introduce?,0.9286,0.932,1.0,0.9
+q007,What changes or compatibility information are described in the spring-data-jpa release '2.6.4'?,0.8182,0.0,1.0,0.8333
+q008,What changes or compatibility information are described in the spring-boot release 'v2.2.1.RELEASE'?,0.6923,0.861,1.0,0.7143
+q009,"According to the official documentation documentation, how does Spring Security :: Spring Boot work and what should a developer know about it?",,0.7549,1.0,0.2857
+q010,What changes or compatibility information are described in the spring-security release '5.3.0.RELEASE'?,0.9091,0.9581,1.0,0.6
