@@ -38,6 +38,18 @@ def health_check():
     }
 
 
+@app.on_event("startup")
+def on_startup():
+    """Pre-warm embedding and cross-encoder models so the first query has zero cold-start load."""
+    try:
+        from app.embeddings.embedder import get_embedding_model
+        from app.retrieval.reranker import get_reranker
+        get_embedding_model()
+        get_reranker()
+    except Exception:
+        pass
+
+
 @app.on_event("shutdown")
 def on_shutdown():
     """Flush any pending background telemetry when the server gracefully shuts down."""

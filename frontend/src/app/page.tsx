@@ -356,8 +356,13 @@ export default function ChatPage() {
             </div>
           ))}
 
-          {/* Loading Skeleton during query execution */}
-          {isLoading && (
+          {/* Loading Skeleton before first streamed token arrives */}
+          {isLoading &&
+            !(
+              messages.length > 0 &&
+              messages[messages.length - 1].role === "assistant" &&
+              messages[messages.length - 1].content.length > 0
+            ) && (
             <div className="w-full rounded-2xl rounded-bl-sm border border-zinc-800 bg-zinc-900/50 p-5">
               <LoadingSkeleton />
             </div>
