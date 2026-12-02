@@ -255,7 +255,7 @@ export default function ChatPage() {
           </button>
 
           <a
-            href="https://github.com"
+            href="https://github.com/kartik19-bit/OpenSource-Navigator"
             target="_blank"
             rel="noopener noreferrer"
             className="p-2 rounded-lg text-zinc-400 hover:text-zinc-100 hover:bg-zinc-900 border border-transparent hover:border-zinc-800 transition-colors"
