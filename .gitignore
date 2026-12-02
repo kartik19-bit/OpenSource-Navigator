@@ -33,7 +33,7 @@ htmlcov/
 
 # HuggingFace & AI models cache
 .cache/
-models/
+/models/
 *.bin
 *.safetensors
 *.onnx
