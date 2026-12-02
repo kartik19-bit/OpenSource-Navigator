@@ -109,13 +109,13 @@ def hybrid_search(
     if not fused_candidates:
         return []
 
-    # Cross-Encoder Reranking on top 4 candidates with Document Diversity
-    rerank_pool = fused_candidates[:min(len(fused_candidates), 4)]
+    # Cross-Encoder Reranking on top fused candidates with Document Diversity
+    rerank_pool = fused_candidates[:min(len(fused_candidates), max(top_k + 2, 8))]
     reranked_results = rerank_results(
         query=query,
         candidates=rerank_pool,
         top_k=top_k,
-        max_per_document=1,
+        max_per_document=2 if top_k >= 6 else 1,
     )
 
     return reranked_results

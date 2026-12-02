@@ -66,8 +66,14 @@ def rerank_results(
 
     reranker = get_reranker()
 
-    # Pass the actual technical content for precise semantic matching
-    pairs = [(query, candidate.get("content", "")) for candidate in candidates]
+    # Pass title + technical content so exact release/issue titles match accurately
+    pairs = [
+        (
+            query,
+            f"{candidate.get('document_title', '')}\n{candidate.get('content', '')}".strip(),
+        )
+        for candidate in candidates
+    ]
 
     scores = reranker.predict(
         pairs,

@@ -75,6 +75,7 @@ def keyword_search(
     and_match = DocumentChunk.content_tsv.op("@@")(and_query)
 
     case_conditions = []
+    title_ilike_clauses = []
     if exact_targets:
         title_ilike_clauses = [Document.title.ilike(f"%{target}%") for target in exact_targets]
         from sqlalchemy import or_
@@ -87,10 +88,18 @@ def keyword_search(
         else_=or_rank
     ).label("rank")
 
+    if title_ilike_clauses:
+        from sqlalchemy import or_
+        match_filter = or_(
+            DocumentChunk.content_tsv.op("@@")(or_query),
+            *title_ilike_clauses,
+        )
+    else:
+        match_filter = DocumentChunk.content_tsv.op("@@")(or_query)
 
     where_conditions = [
         DocumentChunk.content_tsv.is_not(None),
-        DocumentChunk.content_tsv.op("@@")(or_query)
+        match_filter,
     ]
 
     statement = (

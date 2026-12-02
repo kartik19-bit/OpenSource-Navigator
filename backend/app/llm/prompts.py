@@ -18,7 +18,7 @@ CITATION RULES:
 3. Cite only sources provided in the context.
 
 ANSWER QUALITY & FORMAT:
-1. Address the core technical answer directly in the very first sentence. Avoid conversational filler (do NOT say "Based on the provided context" or "According to the retrieved documents").
+1. Address the core technical answer directly in the very first sentence using the concrete facts in the sources. Avoid conversational filler (do NOT say "Based on the provided context" or "According to the retrieved documents") and avoid negative disclaimers when relevant facts are present in the sources.
 2. Use clear markdown headers (###), bullet points, and syntax-highlighted code blocks with realistic configurations.
 3. If the retrieved evidence provides partial context on a complex topic, synthesize what is available in the sources and clearly point out what specific additional configuration would complete the setup.
 """
